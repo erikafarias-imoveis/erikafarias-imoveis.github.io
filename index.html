@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erika Farias | Especialista na Rota DUE</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erikafarias-imoveis.github.io/">
+<meta property="og:title" content="Erika Farias | Especialista na Rota DUE">
+<meta property="og:description" content="Todos os empreendimentos da DUE Incorporadora: Praia dos Carneiros, Muro Alto, Praia do Cupe e Recife. Fotos, plantas e valores. Atendimento em português e inglês.">
+<meta property="og:image" content="https://erikafarias-imoveis.github.io/thumb.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Todos os empreendimentos da DUE Incorporadora na Rota DUE: Praia dos Carneiros, Muro Alto, Praia do Cupe e Recife. Atendimento em português e inglês com Erika Farias, Exclusive DUE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: especialista DUE, calma e elegante, bilíngue para quem compra de longe
+   IDEA: a Rota DUE como um roteiro de costa, cada empreendimento uma parada
+   PICTURE: foto aérea do litoral com a linha da rota e as três paradas
+   COLOUR and TYPE: azul-marinho + dourado da identidade da Erika, areia de fundo; Jost leve + Hanken Grotesk
+   LAYOUT: barra, capa com rota, filtros, vitrine em grade, ficha em tela cheia, rodapé */
+:root{color-scheme:light dark;--sea:#0f1f3d;--sea2:#1b3160;--tq:#c9a45c;--gold2:#b08a43;--coral:#c9a45c;--bg:light-dark(#f7f5f0,#0a1426);--card:light-dark(#fff,#111f3a);--ink:light-dark(#121c30,#eceff5);--mut:light-dark(#5d6577,#a3adc2);--line:light-dark(#e6e0d3,#26365a);--chip:light-dark(#f2eee5,#17284a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}button,select,input{font:inherit}
+:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+/* barra */
+.bar{position:absolute;inset:0 0 auto;z-index:3;color:#fff}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.me{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{width:44px;height:44px;border-radius:50%;border:1px solid var(--tq);color:var(--tq);display:grid;place-items:center;font-family:Jost,sans-serif;font-weight:400;letter-spacing:.04em}
+.me b{display:block;font-weight:600;font-size:16px;line-height:1.2}.me span{font-size:13px;opacity:.85}
+.acts{display:flex;gap:8px;align-items:center}
+.lang{display:flex;border:1px solid rgba(255,255,255,.6);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;color:#fff;border:0;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:600;font-size:14px}
+.lang button.on{background:var(--tq);color:var(--sea)}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--tq);color:var(--sea);font-weight:600;padding:10px 18px;border-radius:999px;text-decoration:none;min-height:44px;border:0;cursor:pointer;white-space:nowrap}
+.wa:hover{filter:brightness(1.08)}
+/* capa */
+.cover{position:relative;min-height:min(640px,92vh);display:flex;align-items:flex-end;color:#fff;background:#0f1f3d url(hero.jpg) center 40%/cover}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,42,.6) 0%,rgba(10,20,42,.2) 35%,rgba(10,20,42,.86) 100%)}
+.cover .wrap{position:relative;width:100%;padding-top:120px;padding-bottom:40px}
+.kick{font-size:15px;font-weight:500;color:#e2c58a;margin:0 0 10px}
+h1{font-family:Jost,sans-serif;font-weight:300;font-size:clamp(34px,5.2vw,58px);line-height:1.05;margin:0;max-width:17ch;text-wrap:balance}
+.lede{max-width:58ch;font-size:17px;margin:16px 0 0;color:#e6e9f0}
+.route{margin-top:30px;position:relative}
+.route svg{position:absolute;left:0;right:0;top:21px;width:100%;height:12px;overflow:visible}
+.route path{stroke:#c9a45c;stroke-width:1.5;fill:none;stroke-dasharray:4 6;opacity:.7}
+.stops{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
+.stops button{width:100%;text-align:left;background:transparent;border:0;color:#fff;cursor:pointer;padding:0;display:flex;flex-direction:column;gap:6px}
+.stops i{width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--tq);margin:14px 0 6px;box-shadow:0 0 0 6px rgba(201,164,92,.3)}
+.stops b{font-family:Jost,sans-serif;font-weight:400;font-size:clamp(18px,2.2vw,24px);line-height:1.1}
+.stops span{font-size:14px;opacity:.85}
+.stops button.on b{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+/* filtros */
+.filters{background:var(--card);border-radius:14px;box-shadow:0 10px 30px rgba(15,31,61,.12);padding:12px;margin:-24px auto 0;display:grid;grid-template-columns:2fr repeat(4,minmax(0,1fr));gap:10px;position:relative;z-index:2}
+.filters input,.filters select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:46px}
+@media(max-width:860px){.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:22px 0 14px;color:var(--mut);font-size:14px}
+.tog{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:600;color:var(--ink)}
+.tog input{width:20px;height:20px;accent-color:var(--tq)}
+.clear{background:none;border:0;color:light-dark(var(--gold2),var(--tq));font-weight:600;cursor:pointer;min-height:40px;padding:0 4px}
+/* grade */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:20px;padding-bottom:48px}
+.card{background:var(--card);border:0;border-radius:14px;overflow:hidden;padding:0;text-align:left;color:inherit;cursor:pointer;display:flex;flex-direction:column;box-shadow:0 1px 3px rgba(0,0,0,.07);transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(15,31,61,.14)}
+.ph{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--sea2)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph .ill{position:absolute;inset:0;display:grid;place-items:center;color:#e2c58a;font-family:Jost,sans-serif;font-size:30px;font-weight:300;letter-spacing:.06em;background:linear-gradient(160deg,#2a4478 0%,#1b3160 50%,#0f1f3d 100%)}
+.ph .ill small{display:block;font:500 13px 'Hanken Grotesk',sans-serif;letter-spacing:0;opacity:.85;text-align:center;margin-top:6px}
+.tag{position:absolute;left:10px;top:10px;background:rgba(15,31,61,.88);color:#fff;font-size:13px;padding:4px 10px;border-radius:999px}
+.tag.new{background:var(--tq);color:var(--sea);font-weight:600}
+.sand{position:absolute;right:10px;top:10px;background:#fff;color:var(--sea);font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.loc{font-size:13px;color:var(--mut)}
+.nm{font-family:Jost,sans-serif;font-weight:400;font-size:22px;line-height:1.15}
+.sp{font-size:14px;color:var(--mut)}
+.pr{margin-top:auto;padding-top:10px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.pr small{font-size:13px;color:var(--mut)}.pr b{font-size:20px;color:light-dark(var(--sea),#e2c58a);white-space:nowrap}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:40px 10px}
+/* sobre */
+.about{background:var(--sea);color:#e4e8f0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;padding-top:56px;padding-bottom:56px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr;gap:24px}}
+.about h2{font-family:Jost,sans-serif;font-weight:300;font-size:clamp(28px,3.4vw,40px);line-height:1.1;margin:0 0 14px;color:#fff;text-wrap:balance}
+.about p{margin:0 0 12px;max-width:60ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{border-top:1px solid rgba(255,255,255,.2);padding-top:12px;display:grid;grid-template-columns:34px 1fr;gap:10px}
+.steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;border:1px solid var(--tq);display:grid;place-items:center;font-size:13px;color:#fff}
+.steps b{color:#fff;display:block}
+.note{font-size:13px;opacity:.8}
+/* rota */
+.rota{background:var(--card)}
+.rota .wrap{padding-top:56px;padding-bottom:56px}
+.rota h2{font-family:Jost,sans-serif;font-weight:300;font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:0 0 12px;text-wrap:balance}
+.rota h3{font-family:Jost,sans-serif;font-weight:400;font-size:clamp(22px,2.4vw,28px);margin:44px 0 10px}
+.rota .lead{max-width:66ch;color:var(--mut);margin:0}
+.map{margin:22px 0 0;border-radius:14px;overflow:hidden;background:#eee}
+.map img{width:100%;display:block}
+.beaches{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.beaches span{background:var(--chip);border-radius:999px;padding:6px 12px;font-size:14px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:16px}
+.vcard{background:var(--bg);border-radius:12px;overflow:hidden}
+.vcard img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.vcard div{padding:12px 14px 16px}.vcard b{display:block;font-size:17px;margin-bottom:4px}.vcard p{margin:0;font-size:15px;color:var(--mut)}
+.bens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:16px;list-style:none;padding:0}
+.bens li{border:1px solid var(--line);border-radius:12px;padding:16px}
+.bens b{display:block;font-size:16px;margin-bottom:4px}.bens li span{font-size:15px;color:var(--mut)}
+.bens em{font-style:normal;color:light-dark(var(--gold2),var(--tq));font-size:13px;font-weight:600;display:block;margin-bottom:6px}
+.fine{font-size:13px;color:var(--mut);margin-top:14px;max-width:90ch}
+.navl{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 6px}
+
+.gtabs{position:absolute;left:12px;top:12px;display:flex;gap:6px;z-index:2}
+.gtabs button{border:0;border-radius:999px;padding:8px 14px;min-height:40px;font-weight:600;font-size:14px;cursor:pointer;background:rgba(255,255,255,.9);color:var(--sea)}
+.gtabs button.on{background:var(--tq);color:var(--sea)}
+.cap{position:absolute;left:50%;transform:translateX(-50%);bottom:12px;background:rgba(15,31,61,.9);color:#fff;font-size:14px;padding:5px 12px;border-radius:999px;max-width:80%;text-align:center}
+.slide.plan{background:#fff}.slide.plan img{object-fit:contain}
+.slide .none{color:#fff;padding:20px;text-align:center;max-width:40ch}
+footer{background:#0a1426;color:#a9b3c7;font-size:14px;padding:26px 0;text-align:center}
+footer b{color:#e2c58a}
+/* ficha */
+.modal{position:fixed;inset:0;background:rgba(5,20,22,.78);display:none;align-items:flex-start;justify-content:center;padding:16px;z-index:9;overflow:auto}
+.modal.on{display:flex}
+.box{background:var(--card);border-radius:16px;max-width:1000px;width:100%;margin:auto;overflow:hidden}
+.gal{position:relative;background:#0a1426}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:16/9;max-height:66vh;display:flex;align-items:center;justify-content:center}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide .ill{width:100%;height:100%;display:grid;place-items:center;color:#e2c58a;font-family:Jost,sans-serif;font-size:40px;font-weight:300;background:linear-gradient(160deg,#2a4478,#0f1f3d)}
+.nav,.cls{position:absolute;background:rgba(255,255,255,.92);border:0;width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer;color:var(--sea)}
+.nav{top:50%;transform:translateY(-50%)}.nav.l{left:10px}.nav.r{right:10px}
+.cls{right:10px;top:10px;font-size:18px;z-index:2}
+.pos{position:absolute;left:12px;bottom:12px;background:rgba(15,31,61,.88);color:#fff;font-size:13px;padding:3px 10px;border-radius:999px}
+.mb{padding:22px 24px 28px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px}
+@media(max-width:760px){.mb{grid-template-columns:1fr;padding:18px 16px 24px}}
+.mb h2{font-family:Jost,sans-serif;font-weight:300;font-size:clamp(28px,3.6vw,40px);line-height:1.05;margin:4px 0 8px}
+.facts,.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.facts span{background:var(--chip);border-radius:8px;padding:6px 10px;font-size:14px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:14px}
+h3{font-size:16px;margin:20px 0 6px}
+.desc{font-size:16px;margin:0}
+.warn{background:light-dark(#fbf5e8,#2c2717);border-left:3px solid var(--coral);padding:10px 12px;border-radius:6px;font-size:14px;margin-top:14px}
+.side{background:var(--chip);border-radius:14px;padding:18px;align-self:start}
+.side .big{font-size:28px;font-weight:700;color:light-dark(var(--sea),#e2c58a);white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:14px}
+td,th{padding:7px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;white-space:nowrap;padding-left:8px}
+.side .wa{width:100%;margin-top:6px}
+.lnk{width:100%;margin-top:8px;background:transparent;border:1px solid var(--line);border-radius:999px;min-height:44px;font-size:14px;cursor:pointer;color:var(--ink)}
+.src{font-size:13px;color:var(--mut);margin-top:10px}
+@media(max-width:600px){.stops span{display:none}.me span{display:none}.bar .wa span{display:none}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+@media(max-width:600px){.navl{display:none}.slide{aspect-ratio:4/3}.cap{position:static;transform:none;display:block;border-radius:0;max-width:none;font-size:13px;padding:8px 12px}.cap[hidden]{display:none}.gtabs button{padding:6px 12px;min-height:36px}.pos{bottom:auto;top:58px;left:auto;right:12px}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+ <a class="me" href="#" id="home"><span class="mono">EF</span><span><b>Erika Farias</b><span data-t="role"></span></span></a>
+ <div class="acts"><a class="navl" href="#rota-due" id="navr" data-t="navRota"></a>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button data-l="pt">PT</button><button data-l="en">EN</button></div>
+  <a class="wa" id="wa1" target="_blank" rel="noopener">WhatsApp<span> · +55 81 99759-0088</span></a>
+ </div>
+</div></header>
+
+<section class="cover"><div class="wrap">
+ <p class="kick" data-t="kick"></p>
+ <h1 data-t="h1"></h1>
+ <p class="lede" data-t="lede"></p>
+ <div class="route">
+  <svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path d="M1 6 C 20 0, 30 12, 50 6 S 80 0, 99 6"/></svg>
+  <ul class="stops" id="stops"></ul>
+ </div>
+</div></section>
+
+<main class="wrap">
+ <div class="filters">
+  <input id="q" data-ph="search" aria-label="Buscar">
+  <select id="fr" aria-label="Destino"></select>
+  <select id="fq" aria-label="Quartos"></select>
+  <select id="fp" aria-label="Investimento"></select>
+  <select id="fs" aria-label="Fase"></select>
+ </div>
+ <div class="meta"><span id="cnt" aria-live="polite"></span>
+  <span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><label class="tog"><input type="checkbox" id="fb"><span data-t="beach"></span></label><button class="clear" id="clr" data-t="clear"></button></span></div>
+ <div class="grid" id="grid"></div>
+</main>
+
+<section class="rota" id="rota-due"><div class="wrap">
+ <h2 data-t="rH"></h2><p class="lead" data-t="rP"></p>
+ <div class="beaches" id="beaches"></div>
+ <div class="map"><img src="villa-f3.jpg" alt="Rota DUE" loading="lazy"></div>
+ <h3 data-t="vH"></h3><p class="lead" data-t="vP"></p>
+ <div class="vgrid" id="vgrid"></div>
+ <p class="fine" data-t="vFine"></p>
+ <h3 data-t="bH"></h3>
+ <ul class="bens" id="bens"></ul>
+ <p class="fine" data-t="bFine"></p>
+ <h3 data-t="eH"></h3><p class="lead" data-t="eP"></p>
+ <ul class="bens" id="eco"></ul>
+ <p class="fine" data-t="eFine"></p>
+</div></section>
+<section class="about"><div class="wrap">
+ <div><h2 data-t="aboutH"></h2><p data-t="aboutP1"></p><p data-t="aboutP2"></p><a class="wa" id="wa2" target="_blank" rel="noopener" data-t="talk"></a></div>
+ <div><h3 style="color:#fff;margin-top:0" data-t="howH"></h3><ol class="steps" id="steps"></ol><p class="note" data-t="howNote"></p></div>
+</div></section>
+
+<footer><div class="wrap"><b>Erika Farias</b> · Exclusive DUE · Nogueira Venda de Imóveis · CRECI-J 11353-J · WhatsApp +55 81 99759-0088<br><span data-t="foot"></span></div></footer>
+
+<div class="modal" id="md" role="dialog" aria-modal="true" aria-labelledby="mn"><div class="box">
+ <div class="gal"><div class="track" id="tr"></div>
+  <button class="nav l" id="gp" aria-label="‹">‹</button><button class="nav r" id="gn" aria-label="›">›</button>
+  <button class="cls" id="mc" aria-label="Fechar / Close">✕</button><span class="pos" id="ps"></span><div class="gtabs" id="gt"></div><span class="cap" id="gc" hidden></span></div>
+ <div class="mb">
+  <div><div class="loc" id="ml"></div><h2 id="mn"></h2><div class="facts" id="mf"></div>
+   <p class="desc" id="mdsc"></p><div id="mwarn"></div>
+   <h3 data-t="hl"></h3><div class="chips" id="mh"></div></div>
+  <aside class="side"><div class="loc" id="mpl"></div><div class="big" id="mp"></div>
+   <table id="mt"></table>
+   <a class="wa" id="mw" target="_blank" rel="noopener" data-t="want"></a>
+   <button class="lnk" id="cp" data-t="copy"></button>
+   <div class="src" id="msrc"></div></aside>
+ </div>
+</div></div>
+
+<script>
+{
+const WA='5581997590088';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='pt';
+const T={
+ pt:{role:'Especialista DUE · Exclusive DUE',kick:'Todos os empreendimentos da DUE Incorporadora',h1:'A Rota DUE, do Recife à Praia dos Carneiros',lede:'Studios, apartamentos, coberturas e casas de praia para morar, passar temporadas ou investir no litoral sul de Pernambuco. Tabela atualizada e atendimento direto comigo, em português ou inglês, inclusive para quem compra do exterior.',search:'Buscar: empreendimento, praia, studio, 3 quartos…',beach:'Só pé na areia',clear:'Limpar filtros',allR:'Todos os destinos',allQ:'Quartos',allP:'Investimento',allS:'Todas as fases',p1:'Até R$ 650 mil',p2:'R$ 650 mil a 1,5 mi',p3:'Acima de R$ 1,5 mi',s1:'Prontos',s2:'Em obras',s3:'Lançamento',studio:'Studio',q4:'4 quartos ou mais',qn:n=>n+(n>1?' quartos':' quarto'),cnt:n=>n+(n>1?' empreendimentos':' empreendimento'),from:'a partir de',ask:'Consulte',none:'Nenhum empreendimento com esses filtros. Me chame no WhatsApp que eu encontro a opção certa para você.',hl:'Destaques',want:'Quero saber mais pelo WhatsApp',copy:'Copiar link deste empreendimento',copied:'Link copiado!',unit:'Tipologia',area:'m²',val:'Valor',special:'* condição especial até 30/11/2026',priceL:'Valores de referência',src:'Fonte: tabelas DUE de novembro/2026 e Portfólio DUE 5.0. Valores incluem corretagem e estão sujeitos a disponibilidade e alteração sem aviso. ITBI e custas de cartório por conta do comprador. Imagens ilustrativas.',talk:'Conversar com a Erika',aboutH:'Atendimento de especialista, do primeiro contato à entrega das chaves',aboutP1:'Sou Erika Farias, especialista DUE na Exclusive DUE. Atendo clientes no Brasil e no exterior, com vivência acadêmica e profissional nos Estados Unidos e atendimento fluente em inglês.',aboutP2:'Apresento cada empreendimento por vídeo, envio plantas e tabela do dia e acompanho você em todas as etapas da compra.',howH:'Comprando de fora do Brasil',steps:[['CPF','Cadastro de pessoa física, emitido de forma simples, inclusive pelo consulado.'],['Remessa por câmbio','Recursos enviados por instituição autorizada, com origem documentada.'],['Assinatura à distância','Contrato com assinatura digital ou por procuração.'],['Gestão da locação','Alguns empreendimentos contam com gestão de locação por temporada (ex.: Sintta no Habitá).']],howNote:'Cada caso deve ser validado com assessoria jurídica e contábil.',foot:'Valores e disponibilidade sujeitos a confirmação. Não há promessa de rentabilidade ou valorização. Imagens ilustrativas.',deliv:'Entrega',ready:'Pronto para morar',sand:'Pé na areia',msg:n=>`Olá Erika! Vi o site e tenho interesse no ${n}.`,msg0:'Olá Erika! Vi o site da Rota DUE e gostaria de mais informações.',navRota:'Rota DUE',photos:'Fotos',plans:'Plantas',noPlans:'As plantas deste empreendimento estão disponíveis sob consulta. Me chame no WhatsApp que eu envio.',
+ rH:'Rota DUE: um imóvel, vários destinos',rP:'Cerca de 100 km de litoral, entre o litoral sul de Pernambuco e o norte de Alagoas, com águas claras e mornas o ano todo. Quem compra um DUE passa a fazer parte de toda a rota, perto dos aeroportos internacionais do Recife e de Maceió.',
+ vH:'Centro da Villa: o clube de quem é proprietário DUE',vP:'Cada região da Rota DUE terá o seu Centro da Villa, uma estrutura de resort exclusiva para proprietários de empreendimentos DUE. O primeiro é o da Villa Carneiros, inspirado no conceito de "centrinho" dos destinos de praia mais disputados: gastronomia, esporte, compras e acesso à praia a poucos passos de casa.',
+ villa:[['villa-f4','Centro da Villa','Ponto de encontro com 5 operações gastronômicas e piscinas para curtir o pós-praia com a família e os amigos.'],['villa-f7','Arena Carneiros','Cinco quadras poliesportivas de areia, campo de futebol e playground kids.'],['villa-f9','Empório Carneiros','Empório, beer cave e adega para abastecer a casa sem pegar o carro.'],['villa-f14','Passeio do Mar','Acesso exclusivo à praia com experiências sensoriais, área kids, drink bar e bicicletário.']],
+ vFine:'O Centro da Villa não integra o condomínio e terá fins comerciais de segmento a serem definidos pela incorporadora. Imagens meramente ilustrativas.',
+ bH:'Benefícios de ter um imóvel na Rota DUE',
+ bens:[['Investimento','Financiamento na planta em até 90%','Com a Caixa, sujeito à aprovação de crédito e às regras de cada empreendimento.'],['Serviços de resort','Vilas gastronômicas, clubes de praia, shows e eventos exclusivos','Programação e estrutura pensadas para proprietários e hóspedes.'],['Clube de benefícios','Vantagens nos restaurantes e serviços da Rota DUE','Para aproveitar a rota inteira, não só o seu empreendimento.'],['Gestão de hospedagem','Sintta cuida da locação por temporada','Anúncio no Airbnb, no Booking e em outras plataformas, recepção, limpeza e manutenção.'],['Múltiplos destinos','Troque diárias em 6 praias','Compre um DUE e use diárias em outras praias da rota, conforme as regras da DUE.']],
+ bFine:'Benefícios conforme as regras vigentes da DUE e de cada empreendimento. Não há promessa de rentabilidade ou valorização.',
+ eH:'Ecossistema DUE',eP:'A DUE vai além da incorporação: reúne o imóvel, a gestão da hospedagem e as experiências numa mesma estrutura, para você aproveitar quando quiser e ter quem cuide de tudo quando não estiver.',
+ eco:[['Imobiliário','Home Resort DUE','Empreendimentos residenciais com infraestrutura de resort.'],['Hospitalidade','Gestão Sintta','Da criação do anúncio à experiência do hóspede, com atendimento 24h, precificação inteligente, limpeza e manutenção.'],['Experiências','Ativação e eventos','Calendário de eventos e atrações exclusivas, e app com dicas, roteiros e benefícios da região.'],['Transparência','Portal do Investidor','Contas da propriedade e métricas de desempenho acompanhadas 100% online.'],['Impacto social','Parceiros sociais','Associação Superação, Instituto Projeto Neymar Jr., Associação Padre Arlindo, Propósito e Sistema S.']],
+ eFine:'Fontes: Portfólio DUE 5.0, books Villa Carneiros, Costa do Mar, Costa dos Coqueiros e Habitá Home Resort.'},
+ en:{role:'DUE specialist · Exclusive DUE',kick:'Every DUE Incorporadora development',h1:'The DUE Route, from Recife to Carneiros Beach',lede:'Studios, apartments, penthouses and beach houses to live in, spend the season or invest on the southern coast of Pernambuco, Brazil. Current price lists and direct service with me, in English or Portuguese, including for buyers living abroad.',search:'Search: development, beach, studio, 3 bedrooms…',beach:'Beachfront only',clear:'Clear filters',allR:'All destinations',allQ:'Bedrooms',allP:'Budget',allS:'All stages',p1:'Up to US$ 113k',p2:'US$ 113k to 261k',p3:'Above US$ 261k',s1:'Ready',s2:'Under construction',s3:'Launch',studio:'Studio',q4:'4+ bedrooms',qn:n=>n+(n>1?' bedrooms':' bedroom'),cnt:n=>n+(n>1?' developments':' development'),from:'from',ask:'On request',none:'No development matches these filters. Message me on WhatsApp and I will find the right option for you.',hl:'Highlights',want:'Ask me on WhatsApp',copy:'Copy link to this development',copied:'Link copied!',unit:'Type',area:'m²',val:'Price',special:'* special condition until 30 Nov 2026',priceL:'Reference prices',src:'Source: DUE price lists, November 2026, and DUE Portfolio 5.0. Contract prices are in Brazilian reais (BRL); US dollar amounts are estimates at the Central Bank of Brazil PTAX rate of 26 Nov 2026 (US$ 1 = R$ 5.7446) and change with the exchange rate. Brokerage included, subject to availability and change without notice. Transfer tax and notary fees paid by the buyer. Images are illustrative.',talk:'Talk to Erika',aboutH:'Specialist service, from first contact to key handover',aboutP1:'I am Erika Farias, DUE specialist at Exclusive DUE. I work with clients in Brazil and abroad, with academic and professional experience in the United States and fluent English.',aboutP2:'I present each development by video call, send floor plans and the current price list, and guide you through every step of the purchase.',howH:'Buying from outside Brazil',steps:[['CPF','Brazilian taxpayer number, simple to obtain, including through a consulate.'],['International transfer','Funds sent through an authorized institution, with documented origin.'],['Remote signing','Contract signed digitally or through a power of attorney.'],['Rental management','Some developments offer holiday-rental management (e.g. Sintta at Habitá).']],howNote:'Each case should be reviewed with legal and tax advisors.',foot:'Prices and availability subject to confirmation. No return or appreciation is promised. Images are illustrative.',deliv:'Delivery',ready:'Ready to move in',sand:'Beachfront',msg:n=>`Hi Erika! I saw your website and I'm interested in ${n}.`,msg0:'Hi Erika! I saw your DUE Route website and would like more information.',navRota:'DUE Route',photos:'Photos',plans:'Floor plans',noPlans:'Floor plans for this development are available on request. Message me on WhatsApp and I will send them.',
+ rH:'The DUE Route: one home, many destinations',rP:'About 100 km of coastline between southern Pernambuco and northern Alagoas, with clear, warm water all year round. Owning a DUE home makes you part of the whole route, close to the international airports of Recife and Maceió.',
+ vH:'Centro da Villa: the clubhouse for DUE owners',vP:'Each region of the DUE Route will have its own Centro da Villa, a resort facility exclusive to owners of DUE developments. The first is at Villa Carneiros, inspired by the village-square feel of the most sought-after beach towns: dining, sports, shopping and beach access a few steps from home.',
+ villa:[['villa-f4','Centro da Villa','A meeting point with 5 dining venues and pools for after-beach time with family and friends.'],['villa-f7','Arena Carneiros','Five multi-sport sand courts, a football pitch and a kids playground.'],['villa-f9','Empório Carneiros','Market, beer cave and wine cellar to stock the house without taking the car.'],['villa-f14','Passeio do Mar','Exclusive beach access with sensory experiences, kids area, drink bar and bike rack.']],
+ vFine:'The Centro da Villa is not part of the condominium and will have commercial uses to be defined by the developer. Images are illustrative.',
+ bH:'Benefits of owning on the DUE Route',
+ bens:[['Investment','Off-plan financing of up to 90%','With Caixa, subject to credit approval and each development\'s rules.'],['Resort services','Dining villages, beach clubs, shows and exclusive events','Facilities and programming for owners and guests.'],['Benefits club','Perks at restaurants and services along the DUE Route','Enjoy the whole route, not just your own development.'],['Hosting management','Sintta handles holiday rentals','Listing on Airbnb, Booking and other platforms, check-in, cleaning and maintenance.'],['Many destinations','Swap nights across 6 beaches','Own a DUE home and use nights at other beaches on the route, under DUE rules.']],
+ bFine:'Benefits follow current DUE and development rules. No return or appreciation is promised.',
+ eH:'The DUE ecosystem',eP:'DUE goes beyond development: the home, hosting management and experiences come together in one structure, so you can enjoy it whenever you like and have everything taken care of when you are away.',
+ eco:[['Real estate','DUE Home Resort','Residential developments with resort infrastructure.'],['Hospitality','Sintta management','From creating the listing to the guest experience, with 24/7 guest service, smart pricing, cleaning and maintenance.'],['Experiences','Activation and events','A calendar of exclusive events and attractions, plus an app with local tips, itineraries and perks.'],['Transparency','Investor Portal','Property accounts and performance metrics tracked 100% online.'],['Social impact','Social partners','Associação Superação, Instituto Projeto Neymar Jr., Associação Padre Arlindo, Propósito and Sistema S.']],
+ eFine:'Sources: DUE Portfolio 5.0; Villa Carneiros, Costa do Mar, Costa dos Coqueiros and Habitá Home Resort books.'}
+};
+const R={carneiros:{pt:'Praia dos Carneiros',en:'Carneiros Beach',sub:{pt:'Tamandaré, PE',en:'Tamandaré, PE'}},muro:{pt:'Muro Alto e Cupe',en:'Muro Alto & Cupe',sub:{pt:'Ipojuca, PE',en:'Ipojuca, PE'}},recife:{pt:'Recife',en:'Recife',sub:{pt:'Poço da Panela',en:'Poço da Panela'}}};
+const ST={pronto:['Entregue','Delivered'],obras:['Em obras','Under construction'],lanc:['Lançamento','Launch'],breve:['Breve lançamento','Coming soon']};
+// u: [tipologia pt, tipologia en, m², valor, especial?]
+const D=[
+ {k:'solina',nm:'Solina Carneiros',r:'carneiros',st:'lanc',ent:'nov/2030',sand:1,q:[0],a:'24,48 a 34,81',p:435000,img:['solina','solina-1','solina-2','solina-3','solina-4','solina-5','solina-6','solina-7','solina-8','solina-9','solina-10','solina-implantacao'],
+  d:{pt:'Studios pé na areia na Praia dos Carneiros, pensados para temporada. O proprietário tem acesso ao Centro da Villa, a cerca de 450 m, com a estrutura de resort da DUE. Fluxo direto 40/60: 40% durante a obra e 60% na entrega.',en:'Beachfront studios on Carneiros Beach, designed for holiday stays. Owners have access to the Centro da Villa, about 450 m away, with DUE resort facilities. Direct payment plan 40/60: 40% during construction, 60% at delivery.'},
+  h:{pt:['Pé na areia','Restaurante próprio','Acesso ao Centro da Villa (proprietários)','Entrega mobiliada opcional (Solina Decor)','Parcelas corrigidas pelo INCC'],en:['Beachfront','On-site restaurant','Access to Centro da Villa (owners)','Optional furnished delivery (Solina Decor)','Instalments indexed to INCC']},
+  u:[['Studio 24,48 m²','Studio 24.48 m²','24,48',435000,1],['Studio 24,48 m²','Studio 24.48 m²','24,48',437000],['Térreo studio com garden','Ground-floor studio with garden','34,81',509000,1]]},
+ {k:'coqueiros',nm:'Costa dos Coqueiros',r:'carneiros',st:'obras',ent:'2029',q:[0,2],a:'24,96 a 79,12',p:357000,img:['coqueiros'],
+  d:{pt:'Para quem quer um imóvel perto do mar na Praia dos Carneiros, com lazer completo entregue equipado e acesso ao complexo Viva Carneiros.',en:'For those who want a home close to the sea on Carneiros Beach, with full leisure areas delivered equipped and access to the Viva Carneiros complex.'},
+  h:{pt:['Studio com varanda','Térreo com jardim privativo','Quadra de tênis','Lazer completo entregue equipado','Acesso ao complexo Viva Carneiros'],en:['Studio with balcony','Ground floor with private garden','Tennis court','Full leisure delivered equipped','Access to Viva Carneiros complex']},
+  u:[['Studio','Studio','24,96',357000,1]]},
+ {k:'orla',nm:'Orla Praia dos Carneiros',r:'carneiros',st:'obras',ent:'2028',sand:1,q:[2,3,4,6],a:'59,67 a 218,05',p:1418000,img:['orla'],
+  d:{pt:'A experiência completa à beira-mar em Carneiros: torres com Super Varandas DUE, coberturas rooftop, térreos com piscina e jardim privativos, beach houses e beach club com piscina de borda infinita.',en:'The full beachfront experience in Carneiros: towers with DUE Super Balconies, rooftop penthouses, ground-floor units with private pool and garden, beach houses and a beach club with infinity pool.'},
+  h:{pt:['Pé na areia','Beach club com borda infinita','Super Varandas DUE','Rooftop e térreo com piscina privativa','SPA, sauna e academia','Serviços de resort'],en:['Beachfront','Beach club with infinity pool','DUE Super Balconies','Rooftop and ground floor with private pool','Spa, sauna and gym','Resort services']},
+  u:[['Tipo 3 quartos','3-bed apartment','80',1418000],['Térreo 2 quartos','Ground-floor 2-bed','101,83',1521000,1],['Tipo 4 quartos','4-bed apartment','110,29',1797000,1],['Beach House 3 quartos','3-bed Beach House','151,8',2217000],['Rooftop 4 quartos','4-bed rooftop','156,44',2728000],['Rooftop 6 quartos','6-bed rooftop','218,1',4205000]]},
+ {k:'habita',nm:'Habitá Home Resort',r:'muro',loc:{pt:'Praia do Cupe · Ipojuca, PE',en:'Cupe Beach · Ipojuca, PE'},st:'obras',ent:'2030',sand:1,q:[2,3,4,5,6],a:'59,67 a 650,92',p:1034000,img:['habita','habita-1','habita-2','habita-3','habita-4','habita-5','habita-6','habita-7','habita-8','habita-9','habita-10','habita-11'],
+  d:{pt:'Home resort à beira-mar na Praia do Cupe, com clube de praia, academia de 140 m², quadra de tênis coberta, coberturas com piscina privativa e beach houses. Gestão de locação por temporada pela Sintta.',en:'Beachfront home resort on Cupe Beach, with a beach club, 140 m² gym, covered tennis court, penthouses with private pools and beach houses. Holiday-rental management by Sintta.'},
+  h:{pt:['Pé na areia','Clube de praia','Quadra de tênis coberta','Academia de 140 m²','Coberturas com piscina privativa','Beach houses de 5 e 6 quartos','Gestão de locação Sintta'],en:['Beachfront','Beach club','Covered tennis court','140 m² gym','Penthouses with private pool','5- and 6-bed beach houses','Sintta rental management']},
+  u:[['Tipo 2 quartos','2-bed apartment','59,67',1034000,1],['Tipo 3 quartos','3-bed apartment','80',1395000],['Térreo 3 quartos','Ground-floor 3-bed','119,71',1807000,1],['Tipo 4 quartos','4-bed apartment','110,29',1966000],['Rooftop 3 quartos','3-bed rooftop','156,48',2349000,1],['Rooftop 4 quartos','4-bed rooftop','217,37',4159000],['Beach House 5 quartos','5-bed Beach House','546,45',7422000]]},
+ {k:'costa-do-mar',nm:'Costa do Mar',r:'carneiros',st:'obras',ent:'2027',q:[0,2,3],a:'24,89 a 87,23',p:648000,img:['costa-do-mar'],
+  d:{pt:'Studios, apartamentos e coberturas em Carneiros, com complexo aquático de mais de 1.000 m² e acesso ao complexo Viva Carneiros.',en:'Studios, apartments and penthouses in Carneiros, with a water complex of over 1,000 m² and access to the Viva Carneiros complex.'},
+  h:{pt:['Cobertura rooftop','Térreo com jardim privativo','Complexo aquático +1.000 m²','Lazer completo entregue equipado','Acesso ao complexo Viva Carneiros'],en:['Rooftop penthouse','Ground floor with private garden','Water complex 1,000+ m²','Full leisure delivered equipped','Access to Viva Carneiros complex']},
+  u:[['Térreo studio','Ground-floor studio','43,22',648000,1],['Tipo 2 quartos','2-bed apartment','46,12',683000,1],['Térreo 2 quartos','Ground-floor 2-bed','72',978000],['Rooftop 3 quartos','3-bed rooftop','87,23',1417000]]},
+ {k:'costa-azul',nm:'Costa Azul',r:'carneiros',st:'pronto',ent:'',q:[0,2,3],a:'24,89 a 87,23',p:648000,img:['costa-azul'],
+  d:{pt:'Uma nova forma de ver a vida na Praia dos Carneiros (antigo Villa Carneiros). Empreendimento entregue, com lazer completo e acesso ao complexo Viva Carneiros.',en:'A new way to enjoy life on Carneiros Beach (formerly Villa Carneiros). Delivered, with full leisure areas and access to the Viva Carneiros complex.'},
+  h:{pt:['Entregue','Cobertura rooftop','Térreo com jardim privativo','Complexo aquático +1.000 m²','Acesso ao complexo Viva Carneiros'],en:['Delivered','Rooftop penthouse','Ground floor with private garden','Water complex 1,000+ m²','Access to Viva Carneiros complex']},
+  u:[['Térreo studio','Ground-floor studio','43,22',648000,1],['Térreo 2 quartos','Ground-floor 2-bed','72',850000],['Rooftop 3 quartos','3-bed rooftop','87,23',1364000]]},
+ {k:'boulevard',nm:'Boulevard Praia dos Carneiros',r:'carneiros',st:'obras',ent:'2027',q:[2,3],a:'45,12 a 99,61',p:677000,img:['boulevard'],
+  d:{pt:'Seu novo encontro com a natureza no litoral sul: apartamentos de 2 e 3 quartos com passeio boulevard, empório gourmet e complexo aquático.',en:'Your new meeting point with nature on the south coast: 2- and 3-bed apartments with a boulevard promenade, gourmet emporium and water complex.'},
+  h:{pt:['Passeio boulevard','Empório gourmet','Complexo aquático','Cobertura rooftop','Acesso ao complexo Viva Carneiros'],en:['Boulevard promenade','Gourmet emporium','Water complex','Rooftop penthouse','Access to Viva Carneiros complex']},
+  u:[['Tipo 2 quartos','2-bed apartment','45,12',677000],['Térreo 2 quartos','Ground-floor 2-bed','69,32',949000],['Rooftop 3 quartos','3-bed rooftop','87,03',1305000],['Rooftop 3 quartos','3-bed rooftop','99,61',1494000]]},
+ {k:'nomar',nm:'NoMar Carneiros Ecoliving',r:'carneiros',st:'pronto',ent:'2025',sand:1,q:[0,1,2],a:'26,92 a 74,05',p:800000,img:['nomar'],
+  d:{pt:'Serviços de resort pé na areia em Carneiros. Entregue em 2025, com coberturas rooftop, térreos com jardim e lazer completo.',en:'Beachfront resort services in Carneiros. Delivered in 2025, with rooftop penthouses, ground floors with gardens and full leisure.'},
+  h:{pt:['Pé na areia','Entregue em 2025','Cobertura rooftop','Térreo com jardim privativo','Acesso ao complexo Viva Carneiros'],en:['Beachfront','Delivered in 2025','Rooftop penthouse','Ground floor with private garden','Access to Viva Carneiros complex']},
+  u:[['Rooftop studio','Rooftop studio','55,03',800000],['Térreo 1 quarto','Ground-floor 1-bed','52,93',950000],['Rooftop 1 quarto (com marcenaria)','Rooftop 1-bed (with joinery)','74,05',1200000]]},
+ {k:'cais',nm:'Cais Eco Residência',r:'muro',st:'pronto',ent:'2025',sand:1,q:[1,2,4],a:'36,72 a 175,29',p:null,img:['cais'],
+  d:{pt:'Na beira-mar de Muro Alto, entregue em 2025. Mais de 40 itens de lazer, beach club e restaurante frente mar, coberturas e térreos com piscina privativa e serviços de resort.',en:'On the Muro Alto seafront, delivered in 2025. Over 40 leisure amenities, beach club and seafront restaurant, penthouses and ground floors with private pools, and resort services.'},
+  h:{pt:['Pé na areia','Entregue em 2025','Rooftop com piscina privativa','Térreo com piscina e jardim','Beach club e restaurante frente mar','Concierge 24h'],en:['Beachfront','Delivered in 2025','Rooftop with private pool','Ground floor with pool and garden','Beach club and seafront restaurant','24h concierge']},
+  u:[['Meu Cais · 4 suítes, piscina privativa','Meu Cais · 4 suites, private pool','175,29',3262000,1]]},
+ {k:'nature',nm:'Naturê Eco Residência',r:'muro',st:'pronto',ent:'dez/2026',sand:1,q:[0,2,3],a:'30,27 a 149,46',p:799000,img:['nature'],
+  d:{pt:'Pé na areia em Muro Alto, com coberturas rooftop com piscina privativa, térreos com piscina e jardim e serviços de resort.',en:'Beachfront in Muro Alto, with rooftop penthouses with private pools, ground floors with pool and garden, and resort services.'},
+  h:{pt:['Pé na areia','Rooftop com piscina privativa','Térreo com piscina e jardim','Lazer completo entregue equipado','Serviços de resort'],en:['Beachfront','Rooftop with private pool','Ground floor with pool and garden','Full leisure delivered equipped','Resort services']},
+  u:[['Studio','Studio','30,27',799000],['Rooftop 2 quartos','2-bed rooftop','105,71',1696000,1],['Tipo 3 quartos frente mar','3-bed sea-facing','74,73',2305000],['Térreo 3 quartos','Ground-floor 3-bed','90,47',2475000]]},
+ {k:'tropi',nm:'Tropí Eco Residência',r:'muro',st:'obras',ent:'2027',q:[2,3],a:'56,87 a 149,46',p:1264000,img:['tropi'],
+  d:{pt:'O destino à beira-mar para toda a família em Muro Alto, com coberturas com piscina privativa, térreos com piscina e jardim e serviços de resort.',en:'The seaside destination for the whole family in Muro Alto, with penthouses with private pools, ground floors with pool and garden, and resort services.'},
+  h:{pt:['Rooftop com piscina privativa','Térreo com piscina e jardim','Lazer completo entregue equipado','Serviços de resort'],en:['Rooftop with private pool','Ground floor with pool and garden','Full leisure delivered equipped','Resort services']},
+  u:[['Tipo 2 quartos','2-bed apartment','56,87',1264000],['Rooftop 2 quartos','2-bed rooftop','106,84',1696000,1],['Tipo 3 quartos frente mar','3-bed sea-facing','74,73',1807000,1],['Rooftop 3 quartos','3-bed rooftop','149,46',3600000]]},
+ {k:'kora',nm:'Kora Home Resort',r:'carneiros',st:'breve',ent:'',q:[2,3,4],a:'60,75 a 219,04',p:null,img:['kora'],
+  d:{pt:'O novo home resort da DUE no encontro do rio com o mar, na Praia dos Carneiros: mais de 11 hectares de terreno, mais de 64 mil m² de área verde e complexo aquático para cada torre.',en:'DUE\'s new home resort where the river meets the sea on Carneiros Beach: over 11 hectares of land, over 64,000 m² of green areas and a water complex for each tower.'},
+  warn:{pt:'Material informativo, não constitui oferta. A comercialização só começa após o registro do memorial de incorporação. Cadastre seu interesse comigo.',en:'For information only, not an offer. Sales start only after the development is registered. Register your interest with me.'},
+  h:{pt:['+11 ha de terreno','+64 mil m² de área verde','Complexo aquático por torre','Térreo garden com áreas amplas','Coberturas'],en:['11+ ha of land','64,000+ m² of green areas','Water complex per tower','Large garden ground floors','Penthouses']},
+  u:[]},
+ {k:'casa-do-poco',nm:'Casa do Poço',r:'recife',st:'lanc',ent:'',q:[3],a:'92 a 105',p:1275000,img:['casa-do-poco','cidade'],
+  d:{pt:'Na Rota DUE da cidade: parceria Casa Orange + DUE no Poço da Panela, Recife. Apartamentos de 3 quartos com plantas espaçosas, mais de 20 itens de lazer entregues equipados e decorados, 3 praças e mais de 1.800 m² de área verde.',en:'The city stop on the DUE Route: a Casa Orange + DUE partnership in Poço da Panela, Recife. Spacious 3-bed apartments, over 20 leisure amenities delivered equipped and decorated, 3 squares and over 1,800 m² of green areas.'},
+  h:{pt:['3 quartos, 2 vagas','+20 itens de lazer decorados','3 praças no condomínio','+1.800 m² de área verde','Financiamento na planta CEF'],en:['3 bedrooms, 2 parking spaces','20+ decorated leisure amenities','3 squares in the condominium','1,800+ m² of green areas','Off-plan bank financing']},
+  u:[['3 quartos','3-bed','92,2',1275000,1],['3 quartos','3-bed','105,77',1460000]]}
+];
+const P=(k,a)=>a.map(n=>''+k+'-f'+n);
+const PL=(k,a)=>a.map(x=>[''+k+'-p'+x[0],x[1],x[2]]);
+const MEDIA={
+ solina:{pl:[['solina-p19','Tipologias Solina','Solina unit types'],['solina-p21','Apto tipo · studio 24,48 m²','Standard studio · 24.48 m²'],['solina-p20','Térreo garden · studio 34,81 m²','Garden studio · 34.81 m²'],['solina-implantacao','Implantação','Site plan']]},
+ habita:{pl:PL('hab',[[54,'Tipo 2 quartos · 59,67 m²','2-bed apartment · 59.67 m²'],[52,'Tipo 3 quartos · 80 m²','3-bed apartment · 80 m²'],[50,'Tipo 4 quartos · 110,29 m²','4-bed apartment · 110.29 m²'],[61,'Térreo garden 2 quartos · 97,41 m²','Garden 2-bed · 97.41 m²'],[59,'Térreo garden 3 quartos · 119,71 m²','Garden 3-bed · 119.71 m²'],[57,'Térreo garden 4 quartos · 150,54 m²','Garden 4-bed · 150.54 m²'],[47,'Cobertura 2 quartos · 115,74 m²','2-bed penthouse · 115.74 m²'],[45,'Cobertura 3 quartos · 156,48 m²','3-bed penthouse · 156.48 m²'],[43,'Cobertura 4 quartos · 217,37 m²','4-bed penthouse · 217.37 m²'],[39,'Casa DUE 5 quartos · 546,45 m²','DUE house 5-bed · 546.45 m²'],[38,'Casa DUE 6 quartos · 650,92 m²','DUE house 6-bed · 650.92 m²']])},
+ orla:{f:['orla-f1','orla-f2','orla-f3','orla-f4'],pl:[['orla-p1','Tipo 3 quartos (Torres 1 e 2)','3-bed apartment (Towers 1 & 2)'],['orla-p2','Tipo 4 quartos (Torre 5)','4-bed apartment (Tower 5)'],['orla-p3','Térreo garden 4 quartos (Torre 5)','Garden 4-bed (Tower 5)'],['orla-p4','Rooftop 6 quartos (Torre 5)','6-bed rooftop (Tower 5)']]},
+ coqueiros:{f:P('coq',[14,15,16,17,18,19,24,31,33,37]),pl:PL('coq',[[32,'Studio tipo · 24,96 m²','Standard studio · 24.96 m²'],[34,'Studio garden · 43,08 m²','Garden studio · 43.08 m²'],[36,'Tipo 2 quartos · 45,34 m²','2-bed apartment · 45.34 m²'],[38,'Térreo garden 2 quartos · 79,12 m²','Garden 2-bed · 79.12 m²']])},
+ 'costa-do-mar':{f:P('mar',[11,12,15,16,17,22,26,29]),pl:PL('mar',[[31,'Tipo: studio 24,89 m² e 2 quartos 46,12 m²','Standard: studio 24.89 m² and 2-bed 46.12 m²'],[21,'Térreo garden: studio 43,22 m² e 2 quartos 72 m²','Garden: studio 43.22 m² and 2-bed 72 m²'],[25,'Rooftop studio · 56,71 m²','Rooftop studio · 56.71 m²'],[28,'Rooftop 3 quartos · 87,23 m²','3-bed rooftop · 87.23 m²']])},
+ 'costa-azul':{f:P('azul',[30,31,33,36,37,39,40,43,50]),pl:PL('azul',[[46,'Tipo: studio 24,89 m² e 2 quartos 46,12 m²','Standard: studio 24.89 m² and 2-bed 46.12 m²'],[42,'Térreo garden: studio 43,22 m² e 2 quartos 72 m²','Garden: studio 43.22 m² and 2-bed 72 m²'],[48,'Rooftop studio · 56,71 m²','Rooftop studio · 56.71 m²'],[49,'Rooftop 3 quartos · 87,23 m²','3-bed rooftop · 87.23 m²']])},
+ boulevard:{f:P('boul',[10,13,15,17,18,21,24,29,31,46]),pl:PL('boul',[[35,'Tipo 2 quartos · 45,10 m²','2-bed apartment · 45.10 m²'],[39,'Tipo 2 quartos · 50,78 m²','2-bed apartment · 50.78 m²'],[33,'Térreo garden 2 quartos · 69,32 m²','Garden 2-bed · 69.32 m²'],[28,'Térreo garden 2 quartos · 72,12 m²','Garden 2-bed · 72.12 m²'],[41,'Rooftop 3 quartos · 87,03 m² (piso inferior)','3-bed rooftop · 87.03 m² (lower floor)'],[42,'Rooftop 3 quartos · 87,03 m² (piso superior)','3-bed rooftop · 87.03 m² (upper floor)'],[48,'Rooftop 3 quartos · 99,61 m² (piso inferior)','3-bed rooftop · 99.61 m² (lower floor)'],[49,'Rooftop 3 quartos · 99,61 m² (piso superior)','3-bed rooftop · 99.61 m² (upper floor)']])},
+ nomar:{f:P('nomar',[6,9,10,11,12,14,22,23]),pl:PL('nomar',[[21,'Tipo: 1 quarto 36,61 m² e studio 26,92 m²','Standard: 1-bed 36.61 m² and studio 26.92 m²'],[19,'Térreo: 1 quarto 52,93 m² e studio 33,50 m²','Ground floor: 1-bed 52.93 m² and studio 33.50 m²'],[26,'Rooftop studio','Rooftop studio'],[24,'Rooftop 1 quarto · 74,05 m²','1-bed rooftop · 74.05 m²']])},
+ kora:{f:P('kora',[1,3,10,11,14,15])}
+};
+D.forEach(d=>{const m=MEDIA[d.k]||{};d.img=d.img.map(u=>''+u);d.ph=[...d.img,...(m.f||[])];d.pl=m.pl||[]});
+if(D.find(d=>d.k==='solina'))D.find(d=>d.k==='solina').ph=D.find(d=>d.k==='solina').ph.filter(u=>!/implantacao/.test(u));
+let gm='f';
+const t=k=>T[L][k];
+const brl=v=>{if(L==='en'){return v>=1e6?'R$ '+(v/1e6).toLocaleString('en-US',{maximumFractionDigits:2})+'M':'R$ '+Math.round(v/1000)+'k'}return v>=1e6?'R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2})+' mi':'R$ '+Math.round(v/1000)+' mil'};
+const FX=5.7446;// PTAX Banco Central, 26/11/2026
+const full=v=>'R$ '+Number(v).toLocaleString(L==='en'?'en-US':'pt-BR');
+const usd=v=>{const d=v/FX;return d>=1e6?'US$ '+(d/1e6).toLocaleString('en-US',{maximumFractionDigits:2})+'M':'US$ '+Math.round(d/1000)+'k'};
+const usdFull=v=>'US$ '+(Math.round(v/FX/100)*100).toLocaleString('en-US');
+const ar=s=>L==='en'?s.replace(/,/g,'.').replace(' a ',' to '):s;
+const locOf=d=>d.loc?d.loc[L]:R[d.r][L]+' · '+R[d.r].sub[L];
+const stOf=d=>ST[d.st][L==='en'?1:0];
+const qOf=d=>d.q.map(n=>n===0?t('studio'):n).join(', ').replace(/(\d)(?!.*\d)/,'$1')+(d.q.some(n=>n>0)?(L==='en'?' bed':' quartos'):'');
+const delOf=d=>d.st==='pronto'?(d.ent.includes('/')?t('deliv')+' '+d.ent.replace('dez',L==='en'?'Dec':'dez'):d.ent?(L==='en'?'Delivered ':'Entregue em ')+d.ent.replace('dez','Dec'):t('ready')):(d.ent?t('deliv')+' '+(L==='en'?d.ent.replace('nov','Nov'):d.ent):'');
+const waLink=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+const cover=(d,cls='')=>d.img.length?`<img loading="lazy" src="${esc(d.img[0])}.jpg" alt="${esc(d.nm)}">`:`<div class="ill">${esc(d.ill||d.nm)}<small>${esc(locOf(d))}</small></div>`;
+let fr='',cur=null,gi=0;
+function opts(){
+ $('fr').innerHTML=`<option value="">${t('allR')}</option>`+Object.keys(R).map(k=>`<option value="${k}">${esc(R[k][L])}</option>`).join('');
+ $('fq').innerHTML=`<option value="">${t('allQ')}</option><option value="0">${t('studio')}</option>`+[1,2,3].map(n=>`<option value="${n}">${t('qn')(n)}</option>`).join('')+`<option value="4">${t('q4')}</option>`;
+ $('fp').innerHTML=`<option value="">${t('allP')}</option><option value="0-650000">${t('p1')}</option><option value="650000-1500000">${t('p2')}</option><option value="1500000-1e12">${t('p3')}</option>`;
+ $('fs').innerHTML=`<option value="">${t('allS')}</option><option value="pronto">${t('s1')}</option><option value="obras">${t('s2')}</option><option value="lanc">${t('s3')}</option>`;
+ $('fr').value=fr;
+}
+function stops(){$('stops').innerHTML=Object.keys(R).map(k=>`<li><button data-r="${k}" class="${fr===k?'on':''}"><i></i><b>${esc(R[k][L])}</b><span>${esc(R[k].sub[L])} · ${D.filter(d=>d.r===k).length} ${L==='en'?'developments':'empreendimentos'}</span></button></li>`).join('')}
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function render(){
+ const q=norm($('q').value).trim(),fq=$('fq').value,fp=$('fp').value,fs=$('fs').value,fb=$('fb').checked;fr=$('fr').value;
+ const X=D.filter(d=>{
+  if(fr&&d.r!==fr)return false;
+  if(fb&&!d.sand)return false;
+  if(fs&&!(fs==='lanc'?(d.st==='lanc'||d.st==='breve'):d.st===fs))return false;
+  if(fq!==''&&!d.q.some(n=>+fq===4?n>=4:n===+fq))return false;
+  if(fp){const[a,b]=fp.split('-').map(Number);if(!d.u.some(u=>u[3]>=a&&u[3]<=b))return false}
+  if(q){const hay=norm([d.nm,locOf(d),R[d.r].pt,R[d.r].en,d.d.pt,d.d.en,d.h.pt.join(' '),d.h.en.join(' '),d.u.map(u=>u[0]+' '+u[1]).join(' '),d.q.includes(0)?'studio':''].join(' '));if(!q.split(/\s+/).every(w=>hay.includes(w)))return false}
+  return true});
+ $('cnt').textContent=t('cnt')(X.length);
+ $('grid').innerHTML=X.length?X.map(d=>`<button class="card" data-k="${d.k}"><div class="ph">${cover(d)}<span class="tag${d.st==='lanc'||d.st==='breve'?' new':''}">${esc(stOf(d))}</span>${d.sand?`<span class="sand">${t('sand')}</span>`:''}</div><div class="bd"><div class="loc">${esc(locOf(d))}</div><div class="nm">${esc(d.nm)}</div><div class="sp">${esc(qOf(d))} · ${esc(ar(d.a))} m²${delOf(d)?' · '+esc(delOf(d)):''}</div><div class="pr">${d.p?(L==='en'?`<small>${t('from')}</small><b>${usd(d.p)}</b><small>(${brl(d.p)})</small>`:`<small>${t('from')}</small><b>${brl(d.p)}</b>`):`<b>${d.st==='breve'?esc(stOf(d)):t('ask')}</b>`}</div></div></button>`).join(''):`<div class="empty">${esc(t('none'))}</div>`;
+ stops();
+}
+function lang(l){L=l==='en'?'en':'pt';document.documentElement.lang=L==='en'?'en':'pt-BR';try{localStorage.setItem('due-lang',L)}catch(e){}
+ document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));
+ document.querySelectorAll('[data-t]').forEach(e=>{const v=T[L][e.dataset.t];if(typeof v==='string')e.textContent=v});
+ $('q').placeholder=t('search');
+ $('steps').innerHTML=t('steps').map(s=>`<li><span><b>${esc(s[0])}</b>${esc(s[1])}</span></li>`).join('');
+ $('wa1').href=$('wa2').href=waLink(t('msg0'));
+ $('beaches').innerHTML=['Muro Alto (PE)','Praia do Cupe (PE)','Praia dos Carneiros (PE)','Antunes (AL)','Maragogi (AL)','Japaratinga (AL)'].map(x=>`<span>${esc(x)}</span>`).join('');
+ $('vgrid').innerHTML=t('villa').map(v=>`<div class="vcard"><img src="${esc(v[0])}.jpg" alt="${esc(v[1])}" loading="lazy"><div><b>${esc(v[1])}</b><p>${esc(v[2])}</p></div></div>`).join('');
+ const li=a=>a.map(x=>`<li><em>${esc(x[0])}</em><b>${esc(x[1])}</b><span>${esc(x[2])}</span></li>`).join('');$('bens').innerHTML=li(t('bens'));$('eco').innerHTML=li(t('eco'));
+ opts();render();if(cur&&$('md').classList.contains('on'))fill(cur);
+}
+function gal(d){
+ const isP=gm==='p';const items=isP?d.pl:d.ph.map(u=>[u]);
+ $('gt').innerHTML=`<button data-g="f" class="${isP?'':'on'}">${t('photos')} ${d.ph.length}</button><button data-g="p" class="${isP?'on':''}">${t('plans')} ${d.pl.length}</button>`;
+ $('tr').innerHTML=items.length?items.map((x,i)=>`<div class="slide${isP?' plan':''}"><img src="${esc(x[0])}.jpg" alt="${esc(d.nm)} ${esc(isP?(L==='en'?x[2]:x[1]):i+1)}" ${i?'loading="lazy"':''}></div>`).join(''):`<div class="slide"><div class="none">${esc(t('noPlans'))}</div></div>`;
+ const many=items.length>1;$('gp').hidden=$('gn').hidden=$('ps').hidden=!many;
+ gi=0;$('tr').scrollLeft=0;mark();
+}
+function fill(d){
+ gal(d);
+ $('ml').textContent=locOf(d);$('mn').textContent=d.nm;
+ $('mf').innerHTML=[stOf(d),delOf(d),qOf(d),ar(d.a)+' m²',d.sand?t('sand'):''].filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i).map(x=>`<span>${esc(x)}</span>`).join('');
+ $('mdsc').textContent=d.d[L];
+ $('mwarn').innerHTML=d.warn?`<div class="warn">${esc(d.warn[L])}</div>`:'';
+ $('mh').innerHTML=d.h[L].map(x=>`<span>${esc(x)}</span>`).join('');
+ $('mpl').textContent=d.p?(L==='en'?t('from')+' · '+full(d.p):t('from')):'';$('mp').textContent=d.p?(L==='en'?usdFull(d.p):full(d.p)):(d.st==='breve'?stOf(d):t('ask'));
+ const sp=d.u.some(u=>u[4]);
+ $('mt').innerHTML=d.u.length?`<tr><th>${t('unit')}</th><th class="n">${t('area')}</th><th class="n">${t('val')}</th></tr>`+d.u.map(u=>`<tr><td>${esc(L==='en'?u[1]:u[0])}</td><td class="n">${esc(ar(u[2]))}</td><td class="n">${L==='en'?usdFull(u[3])+(u[4]?'*':'')+'<br><small style="color:var(--mut)">'+full(u[3])+'</small>':full(u[3])+(u[4]?'*':'')}</td></tr>`).join('')+(sp?`<tr><td colspan="3" style="border:0;font-size:13px;color:var(--mut)">${t('special')}</td></tr>`:''):'';
+ $('mw').href=waLink(t('msg')(d.nm));$('cp').textContent=t('copy');
+ $('msrc').textContent=t('src');
+ gi=0;$('tr').scrollLeft=0;mark();
+}
+function mark(){if(!cur)return;const n=$('tr').children.length;$('ps').textContent=(gi+1)+' / '+n;const pl=gm==='p'&&cur.pl[gi];$('gc').hidden=!pl;if(pl)$('gc').textContent=L==='en'?pl[2]:pl[1]}
+function go(i){const n=$('tr').children.length;gi=(i+n)%n;$('tr').scrollTo({left:$('tr').children[gi].offsetLeft,behavior:'smooth'});mark()}
+function open_(k){const d=D.find(x=>x.k===k);if(!d)return;cur=d;gm='f';fill(d);$('md').classList.add('on');$('md').scrollTop=0;document.body.style.overflow='hidden';setHash(d.k)}
+function close_(){$('md').classList.remove('on');document.body.style.overflow='';cur=null;setHash(L==='en'?'en':'')}
+function setHash(h){try{history.replaceState(null,'',location.pathname+location.search+(h?'#'+h:''))}catch(e){}}
+$('grid').onclick=e=>{const c=e.target.closest('.card');if(c)open_(c.dataset.k)};
+$('stops').onclick=e=>{const b=e.target.closest('button[data-r]');if(!b)return;fr=fr===b.dataset.r?'':b.dataset.r;$('fr').value=fr;render();document.querySelector('main').scrollIntoView({behavior:'smooth'})};
+['q','fr','fq','fp','fs','fb'].forEach(id=>$(id).addEventListener('input',render));
+$('clr').onclick=()=>{$('q').value='';fr='';['fr','fq','fp','fs'].forEach(id=>$(id).value='');$('fb').checked=false;render()};
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang(b.dataset.l);if(!cur)setHash(L==='en'?'en':'');else setHash(cur.k+(L==='en'?'-en':''))});
+$('home').onclick=e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})};
+$('gt').onclick=e=>{const b=e.target.closest('button[data-g]');if(!b||!cur)return;gm=b.dataset.g;gal(cur)};
+$('gp').onclick=()=>go(gi-1);$('gn').onclick=()=>go(gi+1);$('mc').onclick=close_;
+$('md').onclick=e=>{if(e.target.id==='md')close_()};
+let st;$('tr').addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const w=$('tr').clientWidth;if(w){gi=Math.round($('tr').scrollLeft/w);mark()}},80)});
+$('cp').onclick=async()=>{if(!cur)return;const u=location.href.split('#')[0]+'#'+cur.k+(L==='en'?'-en':'');try{await navigator.clipboard.writeText(u);$('cp').textContent=t('copied')}catch(e){$('cp').textContent=u}setTimeout(()=>{if(cur)$('cp').textContent=t('copy')},2500)};
+document.addEventListener('keydown',e=>{if(!$('md').classList.contains('on'))return;if(e.key==='Escape')close_();if(e.key==='ArrowRight')go(gi+1);if(e.key==='ArrowLeft')go(gi-1)});
+function fromHash(){let h=decodeURIComponent(location.hash.slice(1));let l=null;
+ if(h==='en'||h==='pt'){l=h;h=''}else if(h==='rota-due'||h==='rota-due-en'){if(h.endsWith('-en'))l='en';if(l&&l!==L)lang(l);setTimeout(()=>$('rota-due').scrollIntoView(),50);return}else if(/-en$/.test(h)){l='en';h=h.slice(0,-3)}
+ if(l&&l!==L)lang(l);
+ if(h&&D.some(d=>d.k===h)){if(!cur||cur.k!==h)open_(h)}else if(cur)close_()}
+window.addEventListener('hashchange',fromHash);
+let saved='pt';try{saved=localStorage.getItem('due-lang')||'pt'}catch(e){}
+lang(saved);fromHash();
+}
+</script>
+</body>
+</html>
