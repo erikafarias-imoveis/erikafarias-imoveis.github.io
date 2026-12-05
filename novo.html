@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erika Farias | Imóveis de alto padrão no litoral</title>
 <meta property="og:type" content="website">
-
+<meta property="og:url" content="https://erikafarias-imoveis.github.io/">
 <meta property="og:title" content="Erika Farias | Imóveis de alto padrão no litoral">
 <meta property="og:description" content="Empreendimentos de alto padrão no litoral de Pernambuco e Alagoas: Praia dos Carneiros, Muro Alto, Praia do Cupe, Maragogi e Recife. Fotos, plantas e valores. Atendimento em português e inglês.">
 <meta property="og:image" content="https://erikafarias-imoveis.github.io/thumb.jpg">
@@ -492,7 +492,7 @@ function fill(d){
  $('mdsc').textContent=(d.ppm&&d.d.pt&&L==='en'?t('ppNoDesc'):'')+(d.d[L]||d.d.pt||'');{const rb=$('rota-due');rb.hidden=!/DUE/.test(bOf(d));rb.open=false;}
  $('mwarn').innerHTML=d.warn?`<div class="warn">${esc(d.warn[L])}</div>`:'';
  $('mh').innerHTML=d.h[L].map(x=>`<span>${esc(x)}</span>`).join('');
- $('mpl').textContent=d.p?(L==='en'?t('from')+' · '+full(d.p):t('from')):'';$('mp').textContent=d.p?(L==='en'?usdFull(d.p):full(d.p)):(d.st==='breve'?stOf(d):t('ask'));
+ $('mpl').textContent=d.ppm?(L==='en'?'Price · '+full(d.p):'Valor'):d.p?(L==='en'?t('from')+' · '+full(d.p):t('from')):'';$('mp').textContent=d.p?(L==='en'?usdFull(d.p):full(d.p)):(d.st==='breve'?stOf(d):t('ask'));
  const sp=d.u.some(u=>u[4]);
  $('mt').innerHTML=d.u.length?`<tr><th>${t('unit')}</th><th class="n">${t('area')}</th><th class="n">${t('val')}</th></tr>`+d.u.map(u=>`<tr><td>${esc(L==='en'?u[1]:u[0])}</td><td class="n">${esc(ar(u[2]))}</td><td class="n">${L==='en'?usdFull(u[3])+(u[4]?'*':'')+'<br><small style="color:var(--mut)">'+full(u[3])+'</small>':full(u[3])+(u[4]?'*':'')}</td></tr>`).join('')+(sp?`<tr><td colspan="3" style="border:0;font-size:13px;color:var(--mut)">${t('special')}</td></tr>`:''):'';
  $('mw').href=waLink(t('msg')(d.nm+(d.ref?' (ref. '+d.ref+')':'')));$('cp').textContent=t('copy');
