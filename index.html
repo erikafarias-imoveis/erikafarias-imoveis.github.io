@@ -520,6 +520,7 @@ function render(){
   if(q){const hay=norm([d.nm,bOf(d),locOf(d),R[d.r].pt,R[d.r].en,d.d.pt,d.d.en,d.h.pt.join(' '),d.h.en.join(' '),d.u.map(u=>u[0]+' '+u[1]).join(' '),d.q.includes(0)?'studio':''].join(' '));if(!q.split(/\s+/).every(w=>hay.includes(w)))return false}
   return true});
  if(fo==='1')X.sort((a,b)=>(a.p==null?1e12:a.p)-(b.p==null?1e12:b.p));else if(fo==='2')X.sort((a,b)=>(b.p||0)-(a.p||0));else if(fo==='3')X.sort((a,b)=>dkey(a)-dkey(b));
+ X.sort((a,b)=>((a.av&&a.av[0]===0)?1:0)-((b.av&&b.av[0]===0)?1:0));
  $('cnt').textContent=t('cnt')(X.length);
  $('grid').innerHTML=X.length?X.map(d=>`<button class="card" data-k="${d.k}"><div class="ph">${cover(d)}<span class="tag${d.st==='lanc'||d.st==='breve'?' new':''}">${esc(stOf(d))}</span>${d.sand?`<span class="sand">${t('sand')}</span>`:''}</div><div class="bd"><div class="loc">${esc(locOf(d))} · ${esc(bOf(d))}</div><div class="nm">${esc(d.nm)}</div><div class="sp">${esc(qOf(d))}${d.a?' · '+esc(ar(d.a))+' m²':''}${delOf(d)?' · '+esc(delOf(d)):''}</div>${d.av&&d.av[0]>0?`<div class="av"><i></i>${esc(t('avTxt')(d.av[0],d.av[2]))}</div>`:''}<div class="pr">${d.av&&d.av[0]===0?`<b>${esc(t('avTxt')(0,d.av[2]))}</b>`:d.p?(L==='en'?`<small>${t('from')}</small><b>${usd(d.p)}</b><small>(${brl(d.p)})</small>`:`<small>${t('from')}</small><b>${brl(d.p)}</b>`):`<b>${d.st==='breve'?esc(stOf(d)):t('ask')}</b>`}</div></div></button>`).join(''):`<div class="empty">${esc(t('none'))}</div>`;
  stops();
