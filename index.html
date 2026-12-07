@@ -417,7 +417,8 @@ const PPM_API='https://api.hubnogueira.com.br/portal/building/';
 const PPM_Q=[
  {f:'is_sale=1',c:['Tamandaré','Ipojuca','Cabo de Santo Agostinho','Maragogi','Japaratinga','São Miguel dos Milagres','Porto de Pedras','Sirinhaém','Rio Formoso'],min:800000},
  {f:'is_repasse=1',c:['Tamandaré','Ipojuca','Cabo de Santo Agostinho','Maragogi','Japaratinga','São Miguel dos Milagres','Porto de Pedras','Sirinhaém','Rio Formoso'],min:800000},
- {f:'is_sale=1',c:['Recife','Jaboatão dos Guararapes'],dist:['Boa Viagem','Pina','Candeias','Piedade'],min:2000000}
+ {f:'is_sale=1',c:['Recife','Jaboatão dos Guararapes'],dist:['Boa Viagem','Pina','Candeias','Piedade'],min:2000000},
+ {f:'is_sale=1',c:['Recife','Jaboatão dos Guararapes'],dist:['Espinheiro','Jaqueira','Graças','Casa Forte','Parnamirim','Aflitos','Tamarineira','Casa Amarela','Monteiro','Apipucos','Santana','Poço da Panela','Poço'],min:1500000}
 ];
 const PX=new Map();let PPL=[],pState=0,pShow=12,pLoading=null;
 const ppDest=x=>{const c=(x.cidade||'').trim(),b=(x.bairro||'').trim().toLowerCase();
@@ -426,6 +427,7 @@ const ppDest=x=>{const c=(x.cidade||'').trim(),b=(x.bairro||'').trim().toLowerCa
  if(c==='Cabo de Santo Agostinho')return['paiva','Paiva · Cabo de Santo Agostinho','Paiva · Cabo de Santo Agostinho'];
  if(/Maragogi|Japaratinga|Milagres|Porto de Pedras/.test(c))return['al','Litoral norte de Alagoas','North coast of Alagoas'];
  if(/Sirinha|Rio Formoso/.test(c))return['sul','Sirinhaém e Rio Formoso','Sirinhaém & Rio Formoso'];
+ if((c==='Recife'||c.indexOf('Jaboatão')===0)&&/espinheiro|jaqueira|graças|gracas|casa forte|parnamirim|aflitos|tamarineira|casa amarela|monteiro|apipucos|santana|poço/.test(b))return['zn','Recife · Zona Norte','Recife · North Zone'];
  return['orla','Orla do Recife e Jaboatão','Recife & Jaboatão seafront']};
 const ppName=x=>{let n=String(x.descricao||'').split(' - ')[0].trim();if(!n||/^casa$/i.test(n))n=(L==='en'?'House':'Casa')+' · '+(x.bairro||'').trim();return n};
 const fixTx=t=>String(t||'').trim().replace(/Sirinhaem/g,'Sirinhaém').replace(/Tamandare\b/g,'Tamandaré');
@@ -504,7 +506,7 @@ function opts(){
  {const v=$('fo').value;$('fo').innerHTML=`<option value="0">${t('o0')}</option><option value="1">${t('o1')}</option><option value="2">${t('o2')}</option><option value="3">${t('o3')}</option>`;if(v)$('fo').value=v;}
  $('fr').value=fr;
 }
-const ppHero={carn:'carneiros',muro:'muro',porto:'muro',paiva:'muro',al:'maragogi',sul:'carneiros',orla:'recife'};
+const ppHero={carn:'carneiros',muro:'muro',porto:'muro',paiva:'muro',al:'maragogi',sul:'carneiros',orla:'recife',zn:'recife'};
 const ppN=k=>PPL.filter(d=>ppHero[d.dest]===k).length;
 function stops(){$('stops').innerHTML=Object.keys(R).map(k=>`<li><button data-r="${k}" class="${fr===k?'on':''}"><i></i><b>${esc(R[k][L])}</b><span>${esc(R[k].sub[L])} · ${t('cnt')(D.filter(d=>d.r===k).length)}${ppN(k)?' · '+t('ppCnt')(ppN(k)):''}</span></button></li>`).join('')}
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
