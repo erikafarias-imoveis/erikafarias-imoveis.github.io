@@ -203,7 +203,7 @@ td.n,th.n{text-align:right;white-space:nowrap;padding-left:8px}
 </div></section>
 
 <style>
-.promo-strip{background:linear-gradient(120deg,#0f1f3d,#0a1426);border-top:2px solid #c9a45c;border-bottom:2px solid #c9a45c;padding:20px 0}
+.promo-strip{background:linear-gradient(120deg,#4a0e18,#6d1420);border-top:2px solid #c9a45c;border-bottom:2px solid #c9a45c;padding:20px 0}
 .promo-strip .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .promo-strip .ptag{position:static;display:inline-block;background:#c9a45c;color:#0a1426;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:8px 15px;border-radius:20px;text-decoration:none;white-space:nowrap}
 .promo-strip .ptag:hover{background:#e2c58a}
@@ -457,6 +457,7 @@ D.sort((a,b)=>{const i=k=>{const n=ORDER.indexOf(k);return n<0?99:n};return i(a.
 const P=(k,a)=>a.map(n=>''+k+'-f'+n);
 const PL=(k,a)=>a.map(x=>[''+k+'-p'+x[0],x[1],x[2]]);
 const MEDIA={
+ 'palm-beach':{f:['palm-beach-f1','palm-beach-f2','palm-beach-f3','palm-beach-f4','palm-beach-f5','palm-beach-f6','palm-beach-f7','palm-beach-f8'],pl:[['palm-p1','Pavimento tipo · studios e 1 quarto','Typical floor · studios and 1-bed'],['palm-p2','Térreo','Ground floor'],['palm-p3','Rooftop · área gourmet e academia','Rooftop · gourmet area and gym']]},
  solina:{pl:[['solina-p19','Tipologias Solina','Solina unit types'],['solina-p21','Apto tipo · studio 24,48 m²','Standard studio · 24.48 m²'],['solina-p20','Térreo garden · studio 34,81 m²','Garden studio · 34.81 m²'],['solina-implantacao','Implantação','Site plan']]},
  habita:{pl:PL('hab',[[54,'Tipo 2 quartos · 59,67 m²','2-bed apartment · 59.67 m²'],[52,'Tipo 3 quartos · 80 m²','3-bed apartment · 80 m²'],[50,'Tipo 4 quartos · 110,29 m²','4-bed apartment · 110.29 m²'],[61,'Térreo garden 2 quartos · 97,41 m²','Garden 2-bed · 97.41 m²'],[59,'Térreo garden 3 quartos · 119,71 m²','Garden 3-bed · 119.71 m²'],[57,'Térreo garden 4 quartos · 150,54 m²','Garden 4-bed · 150.54 m²'],[47,'Cobertura 2 quartos · 115,74 m²','2-bed penthouse · 115.74 m²'],[45,'Cobertura 3 quartos · 156,48 m²','3-bed penthouse · 156.48 m²'],[43,'Cobertura 4 quartos · 217,37 m²','4-bed penthouse · 217.37 m²'],[39,'Casa DUE 5 quartos · 546,45 m²','DUE house 5-bed · 546.45 m²'],[38,'Casa DUE 6 quartos · 650,92 m²','DUE house 6-bed · 650.92 m²']])},
  orla:{f:['orla-f1','orla-f2','orla-f3','orla-f4'],pl:[['orla-p1','Tipo 3 quartos (Torres 1 e 2)','3-bed apartment (Towers 1 & 2)'],['orla-p2','Tipo 4 quartos (Torre 5)','4-bed apartment (Tower 5)'],['orla-p3','Térreo garden 4 quartos (Torre 5)','Garden 4-bed (Tower 5)'],['orla-p4','Rooftop 6 quartos (Torre 5)','6-bed rooftop (Tower 5)']]},
