@@ -508,8 +508,8 @@ const PPM_Q=[
  {f:'is_sale=1',c:[],min:0},
  {f:'is_repasse=1',c:[],min:0}
 ];
-// Vitrine de prontos restrita ao litoral: de Muro Alto (Ipojuca) a Japaratinga (AL)
-const COAST=new Set(['ipojuca','sirinhaem','rio formoso','tamandare','barreiros','sao jose da coroa grande','maragogi','japaratinga','porto de pedras','sao miguel dos milagres','passo de camaragibe','barra de santo antonio','paripueira']);
+// Vitrine de prontos restrita ao litoral: do Paiva (Cabo de Santo Agostinho) e Muro Alto (Ipojuca) a Japaratinga (AL)
+const COAST=new Set(['cabo de santo agostinho','ipojuca','sirinhaem','rio formoso','tamandare','barreiros','sao jose da coroa grande','maragogi','japaratinga','porto de pedras','sao miguel dos milagres','passo de camaragibe','barra de santo antonio','paripueira']);
 const ppCity=x=>String(x.cidade||'').trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const PX=new Map();let PPL=[],pState=0,pShow=12,pLoading=null;
 const ppDest=x=>{const c=(x.cidade||'').trim(),b=(x.bairro||'').trim().toLowerCase();
