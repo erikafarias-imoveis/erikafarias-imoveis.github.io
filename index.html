@@ -216,6 +216,30 @@ td.n,th.n{text-align:right;white-space:nowrap;padding-left:8px}
  <a href="due-promo-dez/">Ver as unidades →</a>
 </div></section>
 
+<style>
+.destinos{padding:38px 0 6px}
+.destinos h2{font-family:Jost,sans-serif;font-weight:300;font-size:clamp(28px,3.6vw,42px);line-height:1.08;margin:0 0 10px}
+.destinos .lead{max-width:66ch;color:var(--mut);margin:0 0 22px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.dcard{background:var(--card);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.07);transition:transform .18s,box-shadow .18s;display:flex;flex-direction:column}
+.dcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(15,31,61,.14)}
+.dcard img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.dcard div{padding:14px 16px 16px}
+.dcard b{font-family:Jost,sans-serif;font-weight:400;font-size:22px;line-height:1.15;display:block;margin-bottom:4px}
+.dcard span{font-size:14px;color:var(--mut);display:block}
+.dcard em{font-style:normal;color:light-dark(var(--gold2),var(--tq));font-weight:600;font-size:14px;display:block;margin-top:8px}
+</style>
+<section class="destinos"><div class="wrap">
+ <h2>Destinos</h2>
+ <p class="lead">Quatro trechos de costa e cidade, um roteiro só: conheça cada destino, as praias e os empreendimentos que a Erika apresenta em cada um.</p>
+ <div class="dgrid">
+  <a class="dcard" href="destinos/maragogi/"><img src="greensea.jpg" alt="Maragogi" loading="lazy"><div><b>Maragogi</b><span>Maragogi e Peroba · AL — o Caribe brasileiro, de piscinas naturais e recifes</span><em>4 empreendimentos · ver o destino →</em></div></a>
+  <a class="dcard" href="destinos/carneiros/"><img src="solina.jpg" alt="Praia dos Carneiros e Tamandaré" loading="lazy"><div><b>Carneiros e Tamandaré</b><span>Praia dos Carneiros e Tamandaré · PE — a igrejinha à beira-mar e a Villa Carneiros</span><em>11 empreendimentos · ver o destino →</em></div></a>
+  <a class="dcard" href="destinos/porto-de-galinhas/"><img src="habita.jpg" alt="Porto de Galinhas, Muro Alto e Cupe" loading="lazy"><div><b>Porto de Galinhas</b><span>Porto de Galinhas, Muro Alto e Cupe · PE — piscinas naturais e home resorts pé na areia</span><em>4 empreendimentos · ver o destino →</em></div></a>
+  <a class="dcard" href="destinos/recife/"><img src="casa-do-poco.jpg" alt="Recife e Zona Norte" loading="lazy"><div><b>Recife</b><span>Recife e Zona Norte · PE — a parada da cidade, no Poço da Panela</span><em>2 empreendimentos · ver o destino →</em></div></a>
+ </div>
+</div></section>
+
 <main class="wrap">
  <div class="filters">
   <input id="q" data-ph="search" aria-label="Buscar">
@@ -403,10 +427,31 @@ const D=[
  {k:'casa-do-poco',b:'Casa Orange + DUE',nm:'Casa do Poço',r:'recife',st:'lanc',ent:'',q:[3],a:'92,2 a 105,77',p:1275000,av:[1,66,86.36],img:['casa-do-poco','cidade'],
   d:{pt:'Na Rota DUE da cidade: parceria Casa Orange + DUE no Poço da Panela, Recife. Apartamentos de 3 quartos com plantas espaçosas, mais de 20 itens de lazer entregues equipados e decorados, 3 praças e mais de 1.800 m² de área verde.',en:'The city stop on the DUE Route: a Casa Orange + DUE partnership in Poço da Panela, Recife. Spacious 3-bed apartments, over 20 leisure amenities delivered equipped and decorated, 3 squares and over 1,800 m² of green areas.'},
   h:{pt:['3 quartos, 2 vagas','+20 itens de lazer decorados','3 praças no condomínio','+1.800 m² de área verde','Financiamento na planta CEF'],en:['3 bedrooms, 2 parking spaces','20+ decorated leisure amenities','3 squares in the condominium','1,800+ m² of green areas','Off-plan bank financing']},
-  u:[['3 quartos','3-bed','92,2',1275000,1],['3 quartos','3-bed','105,77',1460000]]}
+  u:[['3 quartos','3-bed','92,2',1275000,1],['3 quartos','3-bed','105,77',1460000]]},
+ {k:'palm-beach',nm:'Palm Beach Prime',b:'Gênesis',r:'carneiros',loc:{pt:'Praia de Campas · Tamandaré, PE',en:'Campas Beach · Tamandaré, PE'},st:'lanc',ent:'dez/2029',q:[0,1],a:'17,30 a 29,90',p:258980,img:['palm-beach'],
+  d:{pt:'O Palm Beach Prime é o nome comercial do Palm Beach II, da Gênesis, na Praia de Campas, em Carneiros. Studios de 17,30 a 26,35 m² e apartamentos de 1 quarto de 19,25 a 29,90 m², com tabela de lançamento (soft open) de dezembro/2026 e entrega prevista para dezembro de 2029.',en:'Palm Beach Prime is the trade name of Palm Beach II, by Gênesis, on Campas Beach, in Carneiros. Studios from 17.30 to 26.35 m² and 1-bed apartments from 19.25 to 29.90 m², with launch (soft open) prices from December 2026 and delivery expected in December 2029.'},
+  src:{pt:'Fonte: tabela Palm Beach Prime (Gênesis), dezembro/2026 (soft open). Valores sujeitos a disponibilidade e alteração sem aviso. Imagens ilustrativas.',en:'Source: Palm Beach Prime price list (Gênesis), December 2026 (soft open). Prices subject to availability and change without notice. Images are illustrative.'},
+  h:{pt:['Na Praia de Campas','Studios de 17,30 a 26,35 m²','1 quarto de 19,25 a 29,90 m²','Entrega em dez/2029'],en:['On Campas Beach','Studios from 17.30 to 26.35 m²','1-bed from 19.25 to 29.90 m²','Delivery in Dec 2029']},
+  u:[['Studio','Studio','17,30 a 26,35',258980],['1 quarto','1-bed','19,25 a 29,90',null]]},
+ {k:'aurum',nm:'Aurum Hall',b:'FAMA',r:'recife',loc:{pt:'Casa Forte · Recife, PE',en:'Casa Forte · Recife, PE'},st:'lanc',ent:'',q:[3],a:'103 a 136',p:1470000,img:[],ill:'Aurum Hall',
+  d:{pt:'Empreendimento da FAMA em Casa Forte, na Zona Norte do Recife: apartamentos de 3 suítes, de 103 a 129 m², e duplex de 136 m².',en:'A FAMA development in Casa Forte, in Recife\'s North Zone: 3-suite apartments from 103 to 129 m², and a 136 m² duplex.'},
+  src:{pt:'Fonte: material do Aurum Hall (FAMA). Informações sujeitas a alteração pela construtora. Imagens ilustrativas.',en:'Source: Aurum Hall material (FAMA). Details subject to change by the developer. Images are illustrative.'},
+  h:{pt:['3 suítes de 103 a 129 m²','Duplex de 136 m²','Casa Forte, Zona Norte do Recife'],en:['3 suites from 103 to 129 m²','136 m² duplex','Casa Forte, North Zone of Recife']},
+  u:[['3 suítes','3 suites','103 a 129',null],['Duplex','Duplex','136',null]]},
+ {k:'sunset',nm:'Sunset Beach Hall',b:'FAMA',r:'carneiros',loc:{pt:'Tamandaré, PE',en:'Tamandaré, PE'},st:'breve',ent:'',q:[],a:'',p:null,img:[],ill:'Sunset',
+  d:{pt:'Empreendimento da FAMA em Tamandaré, a 300 m da praia e ao lado do Acquaventura. Tem restaurante aberto ao público e selo EDGE de sustentabilidade.',en:'A FAMA development in Tamandaré, 300 m from the beach and next to Acquaventura. It has a restaurant open to the public and EDGE sustainability certification.'},
+  warn:{pt:'Pré-lançamento: material informativo, não constitui oferta. A comercialização só começa após o registro do memorial de incorporação. Cadastre seu interesse pelo botão do WhatsApp nesta página.',en:'Pre-launch: for information only, not an offer. Sales start only after the development is registered. Register your interest with the WhatsApp button on this page.'},
+  src:{pt:'Fonte: material do Sunset Beach Hall (FAMA). Informações sujeitas a alteração pela construtora. Imagens ilustrativas.',en:'Source: Sunset Beach Hall material (FAMA). Details subject to change by the developer. Images are illustrative.'},
+  h:{pt:['A 300 m da praia','Ao lado do Acquaventura','Restaurante aberto ao público','Selo EDGE de sustentabilidade'],en:['300 m from the beach','Next to Acquaventura','Restaurant open to the public','EDGE sustainability certification']},
+  u:[]},
+ {k:'antunes',nm:'Antunes',b:'Grupo CVM',r:'maragogi',loc:{pt:'Praia de Antunes · Maragogi, AL',en:'Antunes Beach · Maragogi, AL'},st:'breve',ent:'',q:[],a:'200 a 600',p:null,img:[],ill:'Antunes',
+  d:{pt:'Condomínio fechado de lotes na Praia de Antunes, em Maragogi: 495 lotes residenciais de 200 a 600 m² e 123.870 m² de área verde preservada. Dois clubes, o Beach Club e um clube de tranquilidade com spa, academia e yoga, e acesso privativo à praia. Entrega prevista em 48 meses, com a construção das casas possível a partir do 30º mês. Incorporação do Grupo CVM, com coordenação comercial da AXIS.',en:'A gated community of residential lots on Antunes Beach, Maragogi: 495 lots from 200 to 600 m² and 123,870 m² of preserved green areas. Two clubs, the Beach Club and a tranquility club with spa, gym and yoga, and private beach access. Delivery expected in 48 months, with house construction possible from month 30. Developed by Grupo CVM, with sales coordination by AXIS.'},
+  warn:{pt:'Pré-lançamento: material informativo, não constitui oferta. A comercialização só começa após o registro do memorial de incorporação. Cadastre seu interesse pelo botão do WhatsApp nesta página.',en:'Pre-launch: for information only, not an offer. Sales start only after the development is registered. Register your interest with the WhatsApp button on this page.'},
+  h:{pt:['495 lotes de 200 a 600 m²','123.870 m² de área verde preservada','Beach Club','Clube de tranquilidade com spa, academia e yoga','Acesso privativo à praia','Casas a partir do 30º mês'],en:['495 lots from 200 to 600 m²','123,870 m² of preserved green areas','Beach Club','Tranquility club with spa, gym and yoga','Private beach access','Houses from month 30']},
+  u:[]}
 ];
 // Ordem da vitrine: carros-chefe à beira-mar → entrada para investidor → em obras → prontos → cidade → pré-lançamentos (cadastro)
-const ORDER=['habita','orla','solina','nature','tropi','costa-do-mar','coqueiros','boulevard','nomar','costa-azul','cais','casa-do-poco','greensea','aura','burgalhau','naya','kora'];
+const ORDER=['habita','orla','solina','nature','tropi','costa-do-mar','coqueiros','boulevard','palm-beach','nomar','costa-azul','cais','casa-do-poco','aurum','greensea','aura','burgalhau','naya','kora','sunset','antunes'];
 D.sort((a,b)=>{const i=k=>{const n=ORDER.indexOf(k);return n<0?99:n};return i(a.k)-i(b.k)});
 const P=(k,a)=>a.map(n=>''+k+'-f'+n);
 const PL=(k,a)=>a.map(x=>[''+k+'-p'+x[0],x[1],x[2]]);
