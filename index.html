@@ -567,7 +567,7 @@ function ppmOpts(){const keep=id=>$(id).value;const v={pc:keep('pc'),pb:keep('pb
  $('pq').innerHTML=`<option value="">${t('allQ')}</option>`+[1,2,3].map(n=>`<option value="${n}">${t('qn')(n)}</option>`).join('')+`<option value="4">${t('q4')}</option>`;
  $('pv').innerHTML=`<option value="">${t('allP')}</option><option value="0-1500000">${L==='en'?'Up to '+usd(1500000):L==='es'?'Hasta R$ 1,5 mi':'Até R$ 1,5 mi'}</option><option value="1500000-3000000">${L==='en'?usd(1500000)+' to '+usd(3000000):'R$ 1,5 a 3 mi'}</option><option value="3000000-1e12">${L==='en'?'Over '+usd(3000000):L==='es'?'Más de R$ 3 mi':'Acima de R$ 3 mi'}</option>`;
  $('pt').innerHTML=`<option value="">${t('ppAllT')}</option><option value="apartamento">${t('ppApto')}</option><option value="casa">${t('ppCasa')}</option><option value="terreno">${L==='en'?'Land':'Terreno'}</option><option value="comercial">${L==='en'?'Commercial':'Comercial'}</option><option value="rural">Rural</option>`;
- $('po').innerHTML=`<option value="0">${t('ppO0')}</option><option value="1">${t('ppO1')}</option><option value="2">${t('ppO2')}</option><option value="3">${t('ppO3')}</option>`;
+ $('po').innerHTML=`<option value="0">${t('ppO0')}</option><option value="1">${t('ppO1')}</option><option value="2">${t('ppO2')}</option><option value="3">${t('ppO3')}</option>`;if(!v.po)$('po').value='2';
  Object.entries(v).forEach(([k,x])=>{if(x&&[...$(k).options].some(o=>o.value===x))$(k).value=x})}
 function ppmRender(){if(!$('pgrid'))return;
  if(pState<2){$('pcnt').textContent=pState===3?'':t('ppLoad');$('pgrid').innerHTML=pState===3?`<p class="empty">${esc(t('ppErr'))}</p>`:'';$('pmore').hidden=true;return}
@@ -608,7 +608,7 @@ const dkey=d=>{if(d.st==='pronto')return 0;const m=String(d.ent||'').match(/([a-
 function opts(){
  {const v=$('fbd').value;const bs=[...new Set(D.map(bOf))].sort((a,b)=>a.localeCompare(b));$('fbd').innerHTML=`<option value="">${t('allB')}</option>`+bs.map(b=>`<option value="${esc(b)}">${esc(b)}</option>`).join('');if(v&&bs.includes(v))$('fbd').value=v;}
  $('fr').innerHTML=`<option value="">${t('allR')}</option>`+Object.keys(R).map(k=>`<option value="${k}">${esc(R[k][L])}</option>`).join('');
- {const v=$('fo').value;$('fo').innerHTML=`<option value="0">${t('o0')}</option><option value="1">${t('o1')}</option><option value="2">${t('o2')}</option><option value="3">${t('o3')}</option>`;$('fo').value=v||'3';}
+ {const v=$('fo').value;$('fo').innerHTML=`<option value="0">${t('o0')}</option><option value="1">${t('o1')}</option><option value="2">${t('o2')}</option><option value="3">${t('o3')}</option>`;$('fo').value=v||'1';}
  $('fr').value=fr;
 }
 const ppHero={carn:'carneiros',muro:'muro',porto:'muro',paiva:'muro',al:'maragogi',sul:'carneiros',orla:'recife',zn:'recife',rec:'recife'};
