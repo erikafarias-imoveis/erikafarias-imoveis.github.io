@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunset Beach Hall · Tamandaré — Apresentação para Adriana</title>
+  <meta name="description" content="Empreendimento em obras em Tamandaré, a 300 m da praia. Opção de 2 dormitórios a partir de R$ 385 mil.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sunset Beach Hall — Tamandaré">
+  <meta property="og:description" content="Empreendimento em obras em Tamandaré, a 300 m da praia. Opção de 2 dormitórios a partir de R$ 385 mil.">
+  <meta property="og:url" content="https://erikafarias.com/apresentacao/sunset-adriana/">
+  <meta property="og:image" content="https://erikafarias.com/apresentacao/sunset-adriana/capa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sunset Beach Hall — Tamandaré">
+  <meta name="twitter:description" content="Empreendimento em obras em Tamandaré, a 300 m da praia. Opção de 2 dormitórios a partir de R$ 385 mil.">
+  <meta name="twitter:image" content="https://erikafarias.com/apresentacao/sunset-adriana/capa.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-2: #162c52;
+      --gold: #c9a45c;
+      --gold-light: #e2c58a;
+      --cream: #faf6ee;
+      --sand: #efe5d3;
+      --ink: #22304a;
+      --muted: #68738a;
+      --white: #ffffff;
+      --line: rgba(15, 31, 61, 0.13);
+      --shadow: 0 24px 60px rgba(15, 31, 61, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "Hanken Grotesk", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: clamp(2.15rem, 5vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 { font-size: 1.35rem; }
+
+    p { margin: 0; }
+
+    .lead {
+      max-width: 720px;
+      margin-top: 22px;
+      color: #46536c;
+      font-size: 1.13rem;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--white);
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(90deg, rgba(7, 17, 35, 0.55) 0%, rgba(7, 17, 35, 0.32) 48%, rgba(7, 17, 35, 0.05) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.55), transparent 46%);
+    }
+
+    .hero-inner {
+      display: flex;
+      min-height: 92vh;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 44px 0 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: auto;
+      color: var(--white);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .brand span:last-child { color: var(--gold-light); }
+
+    .hero .eyebrow { color: var(--gold-light); }
+
+    .hero h1 {
+      max-width: 900px;
+      color: var(--white);
+      font-size: clamp(2.9rem, 8.5vw, 6.2rem);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      line-height: 0.98;
+    }
+
+    .hero-subtitle {
+      margin-top: 10px;
+      color: var(--gold-light);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: clamp(1.15rem, 3vw, 1.8rem);
+      font-weight: 500;
+      letter-spacing: 0.48em;
+      text-transform: uppercase;
+    }
+
+    .hero-message {
+      max-width: 620px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      line-height: 1.4;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    section { padding: 96px 0; }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      gap: 48px;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+
+    .section-heading .lead { margin-top: 0; }
+
+    .dark-section {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .dark-section h2,
+    .dark-section h3 { color: var(--white); }
+
+    .dark-section .lead { color: rgba(255, 255, 255, 0.74); }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      min-height: 210px;
+      padding: 28px;
+      border: 1px solid rgba(226, 197, 138, 0.25);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .feature h3 {
+      margin-bottom: 12px;
+      color: var(--gold-light);
+      font-size: 1.25rem;
+    }
+
+    .feature p { color: rgba(255, 255, 255, 0.78); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .gallery-item {
+      margin: 0;
+      overflow: hidden;
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 14px 36px rgba(15, 31, 61, 0.1);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .gallery-item .caption { margin: 14px 0 16px; }
+
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+
+    .type-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .type-card {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--gold);
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 14px 36px rgba(15, 31, 61, 0.08);
+    }
+
+    .type-card .label {
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .type-card .area {
+      margin-top: 14px;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .type-card .detail {
+      min-height: 52px;
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .type-card .from {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .type-card .price {
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .type-card.featured {
+      background: linear-gradient(140deg, var(--navy), var(--navy-2));
+      border-color: var(--navy);
+      border-top: 4px solid var(--gold);
+      box-shadow: var(--shadow);
+    }
+
+    .type-card.featured .label { color: var(--gold-light); }
+
+    .type-card.featured .area { color: var(--white); }
+
+    .type-card.featured .detail { color: rgba(255, 255, 255, 0.78); }
+
+    .type-card.featured .from { color: var(--gold-light); }
+
+    .type-card.featured .price { color: var(--gold-light); }
+
+    .table-note {
+      margin: -26px 0 40px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .plan-card {
+      padding: 28px;
+      border-radius: 28px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .plan-card img {
+      width: 100%;
+      border-radius: 18px;
+      background: var(--sand);
+    }
+
+    .caption {
+      margin-top: 16px;
+      color: var(--muted);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .conditions {
+      background: var(--sand);
+    }
+
+    .condition-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .condition {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 26px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(15, 31, 61, 0.08);
+    }
+
+    .condition strong {
+      flex: 0 0 auto;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1.1;
+    }
+
+    .condition span { color: #4c5870; }
+
+    .condition-note {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 42px;
+    }
+
+    .doc {
+      padding: 24px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--white);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .doc::before {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 3px;
+      margin: 0 auto 16px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .closing {
+      padding: 110px 0;
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .closing h2 {
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--white);
+    }
+
+    .closing .lead {
+      margin-right: auto;
+      margin-left: auto;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .whatsapp-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 36px;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .whatsapp-button:hover,
+    .whatsapp-button:focus {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .signature {
+      margin-top: 34px;
+      color: rgba(255, 255, 255, 0.7);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .signature strong {
+      display: block;
+      color: var(--white);
+      font-size: 1rem;
+      letter-spacing: 0.22em;
+    }
+
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+
+      .section-heading { grid-template-columns: 1fr; }
+
+      .section-heading { gap: 20px; }
+
+      .feature-grid,
+      .type-grid,
+      .type-grid.four { grid-template-columns: 1fr; }
+
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .condition-list { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .brand span:last-child { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+
+      .container { width: min(100% - 28px, 1120px); }
+
+      .hero-inner {
+        min-height: 88vh;
+        padding-bottom: 44px;
+      }
+
+      .gallery-grid { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: 1fr; }
+
+      .condition { flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-img" src="capa.jpg" alt="Sunset Beach Hall, em Tamandaré">
+    <div class="container hero-inner">
+      <div class="brand">
+        <span>Erika Farias</span>
+        <span>Imóveis de alto padrão no litoral</span>
+      </div>
+
+      <p class="eyebrow">Tamandaré · Pernambuco</p>
+      <h1>Sunset Beach Hall</h1>
+      <p class="hero-subtitle">Tamandaré</p>
+      <p class="hero-message">Empreendimento em obras em Tamandaré, a 300 m da praia, ao lado do Acquaventura, com selo EDGE de sustentabilidade.</p>
+      <div class="hero-meta" aria-label="Destaques do Sunset Beach Hall">
+        <span>A 300 m da praia</span>
+        <span>Ao lado do Acquaventura</span>
+        <span>Em obras</span>
+        <span>Selo EDGE</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="ola-title">
+      <div class="container">
+        <p class="eyebrow">Para você</p>
+        <h2 id="ola-title">Oi, Adriana!</h2>
+        <p class="lead">Montei esta apresentação pra você com a opção de 2 dormitórios na região de Carneiros e Tamandaré, com valor bem abaixo do que você tinha visto. Olha com calma e me fala o que achou.</p>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="empreendimento-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">O empreendimento</p>
+            <h2 id="empreendimento-title">Sunset Beach Hall</h2>
+          </div>
+          <p class="lead">Em Tamandaré, na região da Praia dos Carneiros: perto da praia, ao lado do Acquaventura e com construção sustentável certificada.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>A 300 m da praia</h3>
+            <p>A poucos passos da praia de Tamandaré.</p>
+          </article>
+          <article class="feature">
+            <h3>Ao lado do Acquaventura</h3>
+            <p>Vizinho ao parque aquático Acquaventura, diversão garantida para a família.</p>
+          </article>
+          <article class="feature">
+            <h3>Em obras</h3>
+            <p>Empreendimento em construção, com condições de tabela durante a obra.</p>
+          </article>
+          <article class="feature">
+            <h3>Selo EDGE</h3>
+            <p>Construção sustentável, com certificação internacional de eficiência.</p>
+          </article>
+          <article class="feature">
+            <h3>Restaurante no condomínio</h3>
+            <p>Restaurante dentro do empreendimento, aberto ao público.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="galeria-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Galeria</p>
+            <h2 id="galeria-title">Conheça o Sunset</h2>
+          </div>
+          <p class="lead">Imagens do empreendimento e das áreas de lazer.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="/sunset-1.jpg" alt="Sunset Beach Hall">
+            <figcaption class="caption">Sunset Beach Hall</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/sunset-2.jpg" alt="Sunset Beach Hall">
+            <figcaption class="caption">Sunset Beach Hall</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/sunset-3.jpg" alt="Sunset Beach Hall">
+            <figcaption class="caption">Sunset Beach Hall</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/sunset-4.jpg" alt="Sunset Beach Hall">
+            <figcaption class="caption">Sunset Beach Hall</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/sunset-5.jpg" alt="Sunset Beach Hall">
+            <figcaption class="caption">Sunset Beach Hall</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="/sunset-6.jpg" alt="Sunset Beach Hall">
+            <figcaption class="caption">Sunset Beach Hall</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tipologias-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tipologias</p>
+            <h2 id="tipologias-title">Valores de referência</h2>
+          </div>
+          <p class="lead">Opções para diferentes perfis. Em destaque, a de 2 dormitórios que separei pra você.</p>
+        </div>
+
+        <div class="type-grid four">
+          <article class="type-card">
+            <p class="label">Studio</p>
+            <p class="area">21,51 m²</p>
+            <p class="detail">Opção compacta</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 288 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">Studio garden</p>
+            <p class="area">21,51 m²</p>
+            <p class="detail">Térreo, com área externa</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 313 mil</p>
+          </article>
+
+          <article class="type-card featured">
+            <p class="label">2 dormitórios</p>
+            <p class="area">33,16 a 33,99 m²</p>
+            <p class="detail">Quarto e sala · a opção separada pra você</p>
+            <p class="from">Valor</p>
+            <p class="price">R$ 385 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">Duplex</p>
+            <p class="area">49,05 a 67,79 m²</p>
+            <p class="detail">Dois pavimentos</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 674,5 mil</p>
+          </article>
+        </div>
+
+        <p class="table-note">Metragens e valores conferidos na tabela oficial de vendas do Sunset Beach Hall (dezembro/2026).</p>
+
+        <figure class="plan-card" style="margin:0">
+          <img src="/sunset-p3.jpg" alt="Planta do apartamento de 2 dormitórios do Sunset Beach Hall">
+          <figcaption class="caption">Planta do apartamento de 2 dormitórios (quarto e sala)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="conditions" aria-labelledby="condicoes-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Condições</p>
+            <h2 id="condicoes-title">Condições da unidade de 2 dormitórios</h2>
+          </div>
+          <p class="lead">Estrutura de pagamento durante a obra, com reserva pelo ato e financiamento na entrega.</p>
+        </div>
+
+        <div class="condition-list">
+          <div class="condition">
+            <strong>R$ 13.475</strong>
+            <span><b>Ato de reserva</b> · garante a sua unidade</span>
+          </div>
+          <div class="condition">
+            <strong>3 × 3,5%</strong>
+            <span><b>Atos</b> · 10,5% no total</span>
+          </div>
+          <div class="condition">
+            <strong>21 mensais</strong>
+            <span><b>Parcelas mensais</b> · 10,5% durante a obra</span>
+          </div>
+          <div class="condition">
+            <strong>3 semestrais</strong>
+            <span><b>Parcelas semestrais</b> · 6%</span>
+          </div>
+          <div class="condition">
+            <strong>73%</strong>
+            <span><b>Financiamento na entrega</b></span>
+          </div>
+        </div>
+
+        <p class="condition-note">Condições referentes à unidade de 2 dormitórios, conforme a tabela oficial de vendas de dezembro/2026. Disponibilidade sujeita a confirmação na reserva.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="documentacao-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Reserva</p>
+            <h2 id="documentacao-title">Documentação para reservar</h2>
+          </div>
+          <p class="lead">Para reservar e garantir a sua unidade, separe os documentos abaixo.</p>
+        </div>
+
+        <div class="docs-grid" aria-label="Documentos necessários para a reserva">
+          <div class="doc">RG</div>
+          <div class="doc">CPF</div>
+          <div class="doc">Comprovante de residência</div>
+          <div class="doc">Comprovante de renda</div>
+          <div class="doc">Certidão de estado civil</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="container">
+      <p class="eyebrow">Próximo passo</p>
+      <h2>Vamos marcar uma reunião? Te apresento o projeto e a localização das unidades nele.</h2>
+      <p class="lead">Uma ligação ou videochamada rápida, no melhor horário para você, para tirar suas dúvidas e mostrar onde ficam as unidades no projeto.</p>
+      <a class="whatsapp-button" href="https://wa.me/5581997590088?text=Oi%2C%20Erika!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20Sunset%20Beach%20Hall%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Falar com Erika no WhatsApp · (81) 99759-0088</a>
+      <p class="signature"><strong>Erika Farias</strong>Corretora de imóveis · Hub Nogueira · WhatsApp (81) 99759-0088</p>
+    </div>
+  </footer>
+</body>
+</html>
