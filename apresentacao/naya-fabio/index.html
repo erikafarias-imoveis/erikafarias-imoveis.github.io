@@ -8,11 +8,11 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="NAYA Maragogi | Apresentação para Fabio">
   <meta property="og:description" content="Fabio, preparei essa apresentação do NAYA pra você.">
-  <meta property="og:image" content="https://erikafarias.com/naya.jpg">
+  <meta property="og:image" content="https://erikafarias.com/apresentacao/naya-fabio/capa.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NAYA Maragogi | Apresentação para Fabio">
   <meta name="twitter:description" content="Fabio, preparei essa apresentação do NAYA pra você.">
-  <meta name="twitter:image" content="https://erikafarias.com/naya.jpg">
+  <meta name="twitter:image" content="https://erikafarias.com/apresentacao/naya-fabio/capa.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -99,12 +99,13 @@
       isolation: isolate;
     }
 
-    .hero::before {
-      content: "";
+    .hero-img {
       position: absolute;
       inset: 0;
       z-index: -2;
-      background: url("/naya.jpg") center / cover no-repeat;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
     .hero::after {
@@ -112,7 +113,7 @@
       position: absolute;
       inset: 0;
       z-index: -1;
-      background: linear-gradient(90deg, rgba(7, 17, 35, 0.88) 0%, rgba(7, 17, 35, 0.68) 48%, rgba(7, 17, 35, 0.18) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.68), transparent 46%);
+      background: linear-gradient(90deg, rgba(7, 17, 35, 0.55) 0%, rgba(7, 17, 35, 0.32) 48%, rgba(7, 17, 35, 0.05) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.55), transparent 46%);
     }
 
     .hero-inner {
@@ -598,6 +599,7 @@
 </head>
 <body>
   <header class="hero">
+    <img class="hero-img" src="capa.jpg" alt="NAYA Maragogi ao pôr do sol">
     <div class="container hero-inner">
       <div class="brand">
         <span>Erika Farias</span>
