@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAYA Maragogi — Apresentação para Sandra</title>
+  <meta name="description" content="Lançamento na Praia do Camacho, em Maragogi: studios a partir de R$ 269 mil e 1 quarto frente mar a partir de R$ 620 mil.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NAYA — Maragogi, AL">
+  <meta property="og:description" content="Lançamento na Praia do Camacho, em Maragogi: studios a partir de R$ 269 mil e 1 quarto frente mar a partir de R$ 620 mil.">
+  <meta property="og:url" content="https://erikafarias.com/apresentacao/naya-sandra/">
+  <meta property="og:image" content="https://erikafarias.com/apresentacao/naya-sandra/capa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NAYA — Maragogi, AL">
+  <meta name="twitter:description" content="Lançamento na Praia do Camacho, em Maragogi: studios a partir de R$ 269 mil e 1 quarto frente mar a partir de R$ 620 mil.">
+  <meta name="twitter:image" content="https://erikafarias.com/apresentacao/naya-sandra/capa.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-2: #162c52;
+      --gold: #c9a45c;
+      --gold-light: #e2c58a;
+      --cream: #faf6ee;
+      --sand: #efe5d3;
+      --ink: #22304a;
+      --muted: #68738a;
+      --white: #ffffff;
+      --line: rgba(15, 31, 61, 0.13);
+      --shadow: 0 24px 60px rgba(15, 31, 61, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "Hanken Grotesk", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: clamp(2.15rem, 5vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 { font-size: 1.35rem; }
+
+    p { margin: 0; }
+
+    .lead {
+      max-width: 720px;
+      margin-top: 22px;
+      color: #46536c;
+      font-size: 1.13rem;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--white);
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(90deg, rgba(7, 17, 35, 0.55) 0%, rgba(7, 17, 35, 0.32) 48%, rgba(7, 17, 35, 0.05) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.55), transparent 46%);
+    }
+
+    .hero-inner {
+      display: flex;
+      min-height: 92vh;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 44px 0 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: auto;
+      color: var(--white);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .brand span:last-child { color: var(--gold-light); }
+
+    .hero .eyebrow { color: var(--gold-light); }
+
+    .hero h1 {
+      max-width: 760px;
+      color: var(--white);
+      font-size: clamp(4.8rem, 14vw, 10.5rem);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 0.9;
+    }
+
+    .hero-subtitle {
+      margin-top: 10px;
+      color: var(--gold-light);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: clamp(1.15rem, 3vw, 1.8rem);
+      font-weight: 500;
+      letter-spacing: 0.48em;
+      text-transform: uppercase;
+    }
+
+    .hero-message {
+      max-width: 620px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      line-height: 1.4;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    section { padding: 96px 0; }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      gap: 48px;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+
+    .section-heading .lead { margin-top: 0; }
+
+    .split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 54px;
+      align-items: center;
+    }
+
+    .photo-card {
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      background: var(--sand);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+    }
+
+    .distance-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .distance {
+      padding: 22px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.62);
+    }
+
+    .distance strong {
+      display: block;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .distance span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.35;
+    }
+
+    .dark-section {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .dark-section h2,
+    .dark-section h3 { color: var(--white); }
+
+    .dark-section .lead { color: rgba(255, 255, 255, 0.74); }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      min-height: 210px;
+      padding: 28px;
+      border: 1px solid rgba(226, 197, 138, 0.25);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .feature h3 {
+      margin-bottom: 12px;
+      color: var(--gold-light);
+      font-size: 1.25rem;
+    }
+
+    .feature p { color: rgba(255, 255, 255, 0.78); }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 46px;
+    }
+
+    .gallery figure {
+      margin: 0;
+      overflow: hidden;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+
+    .type-card {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--gold);
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 14px 36px rgba(15, 31, 61, 0.08);
+    }
+
+    .type-card .label {
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .type-card .area {
+      margin-top: 14px;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .type-card .detail {
+      min-height: 52px;
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .type-card .from {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .type-card .price {
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .type-card.featured {
+      grid-column: 1 / -1;
+      border-top: 6px solid var(--gold);
+      background: linear-gradient(120deg, var(--white), #fdf6e3);
+    }
+
+    .type-card.featured .area { font-size: 1.8rem; }
+
+    .type-card.featured .detail { min-height: 0; }
+
+    .type-card.featured .price { font-size: 2.7rem; }
+
+    .table-note {
+      margin: -26px 0 40px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .plan-card {
+      padding: 28px;
+      border-radius: 28px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .plan-card img {
+      width: 100%;
+      border-radius: 18px;
+      background: var(--sand);
+    }
+
+    .caption {
+      margin-top: 16px;
+      color: var(--muted);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .conditions {
+      background: var(--sand);
+    }
+
+    .condition-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .condition {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 26px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(15, 31, 61, 0.08);
+    }
+
+    .condition strong {
+      flex: 0 0 auto;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1.1;
+    }
+
+    .condition span { color: #4c5870; }
+
+    .condition-note {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .urgency {
+      overflow: hidden;
+      border-radius: 30px;
+      background: linear-gradient(120deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      padding: clamp(34px, 6vw, 64px);
+      box-shadow: var(--shadow);
+    }
+
+    .urgency .eyebrow { color: var(--navy); }
+
+    .urgency h2 {
+      max-width: 850px;
+      color: var(--navy);
+      font-size: clamp(2rem, 4.6vw, 3.6rem);
+    }
+
+    .urgency p {
+      max-width: 760px;
+      margin-top: 20px;
+      color: rgba(15, 31, 61, 0.82);
+      font-size: 1.08rem;
+    }
+
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 42px;
+    }
+
+    .doc {
+      padding: 24px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--white);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .doc::before {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 3px;
+      margin: 0 auto 16px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .closing {
+      padding: 110px 0;
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .closing h2 {
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--white);
+    }
+
+    .closing .lead {
+      margin-right: auto;
+      margin-left: auto;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .whatsapp-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 36px;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .whatsapp-button:hover,
+    .whatsapp-button:focus {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .signature {
+      margin-top: 34px;
+      color: rgba(255, 255, 255, 0.7);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .signature strong {
+      display: block;
+      color: var(--white);
+      font-size: 1rem;
+      letter-spacing: 0.22em;
+    }
+
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+
+      .section-heading,
+      .split { grid-template-columns: 1fr; }
+
+      .section-heading { gap: 20px; }
+
+      .feature-grid,
+      .type-grid { grid-template-columns: 1fr; }
+
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .gallery img { height: 190px; }
+
+      .condition-list { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .photo-card img { min-height: 320px; }
+
+      .brand span:last-child { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+
+      .container { width: min(100% - 28px, 1120px); }
+
+      .hero-inner {
+        min-height: 88vh;
+        padding-bottom: 44px;
+      }
+
+      .distance-grid { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: 1fr; }
+
+      .condition { flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-img" src="capa.jpg" alt="NAYA, na Praia do Camacho, Maragogi">
+    <div class="container hero-inner">
+      <div class="brand">
+        <span>Erika Farias</span>
+        <span>Imóveis de alto padrão no litoral</span>
+      </div>
+
+      <p class="eyebrow">Praia do Camacho · Maragogi, AL</p>
+      <h1>NAYA</h1>
+      <p class="hero-subtitle">Maragogi</p>
+      <p class="hero-message">Sandra, preparei essa apresentação do NAYA pra você.</p>
+      <div class="hero-meta" aria-label="Destaques do NAYA">
+        <span>Entre duas reservas ambientais</span>
+        <span>Praia sem acesso público</span>
+        <span>Entrega em setembro de 2030</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="sandra-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Pra você, Sandra</p>
+          <h2 id="sandra-title">Oi, Sandra!</h2>
+          <p class="lead">Você comentou que já conhece Maragogi e que pensa em vir em fevereiro. Enquanto isso, montei a apresentação completa do NAYA pra você ir conhecendo o empreendimento com calma. É o lançamento da construtora MMT na Praia do Camacho, entre duas reservas ambientais, em uma praia sem acesso público — um dos trechos mais exclusivos e preservados de Maragogi.</p>
+
+          <div class="distance-grid" aria-label="Distâncias de referência">
+            <div class="distance">
+              <strong>7 min</strong>
+              <span>do Aeroporto de Maragogi</span>
+            </div>
+            <div class="distance">
+              <strong>5 min</strong>
+              <span>do centro de Maragogi</span>
+            </div>
+            <div class="distance">
+              <strong>2 min</strong>
+              <span>do Salinas Maragogi</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="photo-card" style="margin:0">
+          <img src="/naya-2.jpg" alt="Praia do Camacho, em Maragogi">
+        </figure>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="empreendimento-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">O empreendimento</p>
+            <h2 id="empreendimento-title">Estrutura de resort</h2>
+          </div>
+          <p class="lead">Duas torres em formato de navio, lazer completo e serviços pensados para usar com a família ou alugar por temporada com praticidade.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Duas torres e rooftop</h3>
+            <p>Térreo + 6 pavimentos, com rooftop interligado e piscinas nas duas torres.</p>
+          </article>
+          <article class="feature">
+            <h3>Beach club</h3>
+            <p>Com deck e choperia, de frente para o mar.</p>
+          </article>
+          <article class="feature">
+            <h3>109 vagas rotativas</h3>
+            <p>Estacionamento rotativo com manobrista para você e seus hóspedes.</p>
+          </article>
+          <article class="feature">
+            <h3>Tecnologia</h3>
+            <p>Reconhecimento facial e robôs de entrega e de limpeza no dia a dia do condomínio.</p>
+          </article>
+          <article class="feature">
+            <h3>Flat service</h3>
+            <p>Cadastrado como hotelaria: locação de temporada sem trava, ideal pra usar e alugar quando você não estiver lá.</p>
+          </article>
+          <article class="feature">
+            <h3>Domo Stay</h3>
+            <p>Administradora própria, opcional, que cuida de locação e gestão da sua unidade.</p>
+          </article>
+        </div>
+
+        <div class="gallery" aria-label="Fotos do NAYA Maragogi">
+          <figure><img src="/naya.jpg" alt="Fachada do NAYA Maragogi"></figure>
+          <figure><img src="/naya-3.jpg" alt="Área de lazer do NAYA Maragogi"></figure>
+          <figure><img src="/naya-4.jpg" alt="Piscina do NAYA Maragogi"></figure>
+          <figure><img src="/naya-5.jpg" alt="Interior de unidade do NAYA Maragogi"></figure>
+          <figure><img src="/naya-6.jpg" alt="Áreas comuns do NAYA Maragogi"></figure>
+          <figure><img src="/naya-7.jpg" alt="Vista do NAYA Maragogi"></figure>
+          <figure><img src="/naya-8.jpg" alt="Lazer do NAYA Maragogi"></figure>
+          <figure><img src="/naya-9.jpg" alt="Interior do NAYA Maragogi"></figure>
+          <figure><img src="/naya-10.jpg" alt="Detalhes do NAYA Maragogi"></figure>
+          <figure><img src="/naya-11.jpg" alt="Interior de unidade do NAYA Maragogi"></figure>
+          <figure><img src="/naya-12.jpg" alt="Praia do Camacho, em Maragogi"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tipologias-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tipologias</p>
+            <h2 id="tipologias-title">Valores de referência</h2>
+          </div>
+          <p class="lead">Em destaque, a unidade que mais combina com o que você procura: frente mar, dentro da sua faixa, pra usar e alugar quando não estiver lá.</p>
+        </div>
+
+        <div class="type-grid">
+          <article class="type-card featured">
+            <p class="label">Destaque · 1 quarto frente mar</p>
+            <p class="area">29,81 a 35,77 m²</p>
+            <p class="detail">1 quarto nas pontas do empreendimento, com varanda maior e vista para o mar. Combina com a sua faixa e com o plano de usar e alugar por temporada.</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 620 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">Studio</p>
+            <p class="area">18,17 a 22,19 m²</p>
+            <p class="detail">Sem varanda</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 269 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">1 quarto</p>
+            <p class="area">24,13 a 26,09 m²</p>
+            <p class="detail">Sempre com varanda</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 417 mil</p>
+          </article>
+        </div>
+
+        <p class="table-note">Metragens e valores conferidos na tabela oficial de vendas do NAYA (base 30/11/2026), vigente até 31/12/2026.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="planta-title" style="padding-top:24px">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Planta</p>
+            <h2 id="planta-title">Planta do 1 quarto</h2>
+          </div>
+          <p class="lead">A planta do 1 quarto, a tipologia em destaque nesta apresentação, sempre com varanda.</p>
+        </div>
+
+        <figure class="plan-card" style="margin:0">
+          <img src="/naya-p2.jpg" alt="Planta do 1 quarto do NAYA Maragogi">
+          <figcaption class="caption">Planta do 1 quarto · NAYA Maragogi</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="conditions" aria-labelledby="condicoes-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Condições</p>
+            <h2 id="condicoes-title">Condições de lançamento</h2>
+          </div>
+          <p class="lead">Estrutura de pagamento durante a obra, com reserva pelo Pix e saldo nas chaves.</p>
+        </div>
+
+        <div class="condition-list">
+          <div class="condition">
+            <strong>1%</strong>
+            <span><b>Reserva por Pix</b> · a partir de R$ 2.690</span>
+          </div>
+          <div class="condition">
+            <strong>15%</strong>
+            <span><b>Entrada</b> · reserva + contrato + parcelas de 30 e 60 dias</span>
+          </div>
+          <div class="condition">
+            <strong>Mensais</strong>
+            <span><b>Parcelas mensais</b> · durante a obra</span>
+          </div>
+          <div class="condition">
+            <strong>Semestrais</strong>
+            <span><b>Parcelas semestrais</b> · durante a obra</span>
+          </div>
+          <div class="condition">
+            <strong>45%</strong>
+            <span><b>Na entrega das chaves</b></span>
+          </div>
+          <div class="condition">
+            <strong>INCC</strong>
+            <span><b>Correção</b> · pelo INCC até as chaves</span>
+          </div>
+        </div>
+
+        <p class="condition-note">Tabela oficial de lançamento, vigente até 31/12/2026. Disponibilidade das unidades sujeita a confirmação na reserva.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="urgencia-title">
+      <div class="container">
+        <div class="urgency">
+          <p class="eyebrow">Condições de lançamento</p>
+          <h2 id="urgencia-title">Quem espera, perde a condição de lançamento</h2>
+          <p>A tabela atual vale até 31/12/2026 e as primeiras unidades vendidas ganham os móveis planejados da Finger. Garantindo a sua unidade agora, você trava o valor e as condições do lançamento.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="documentacao-title" style="padding-top:24px">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Reserva</p>
+            <h2 id="documentacao-title">Documentação necessária</h2>
+          </div>
+          <p class="lead">Para reservar e garantir a sua unidade nas condições de lançamento, separe os documentos abaixo.</p>
+        </div>
+
+        <div class="docs-grid" aria-label="Documentos necessários para a reserva">
+          <div class="doc">RG</div>
+          <div class="doc">CPF</div>
+          <div class="doc">Comprovante de residência</div>
+          <div class="doc">Comprovante de renda</div>
+          <div class="doc">Certidão de estado civil</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="container">
+      <p class="eyebrow">Próximo passo</p>
+      <h2>Vamos conversar? Te apresento as unidades e a localização delas no projeto.</h2>
+      <p class="lead">Uma conversa rápida, no melhor horário para você, para tirar suas dúvidas e escolher a unidade ideal. E quando você vier a Maragogi, a gente conhece a região do empreendimento de perto.</p>
+      <a class="whatsapp-button" href="https://wa.me/5581997590088?text=Oi%2C%20Erika!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20NAYA%20e%20quero%20conversar." target="_blank" rel="noopener">Falar com Erika no WhatsApp · (81) 99759-0088</a>
+      <p class="signature"><strong>Erika Farias</strong>Corretora de imóveis · Hub Nogueira · WhatsApp (81) 99759-0088</p>
+    </div>
+  </footer>
+</body>
+</html>
