@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurum Hall | Apresentação para Ivaneide</title>
+  <meta name="description" content="Ivaneide, montei essa apresentação completa do Aurum Hall, em Casa Forte, com valores e condições.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aurum Hall | Apresentação para Ivaneide">
+  <meta property="og:description" content="Ivaneide, montei essa apresentação completa do Aurum Hall pra você, com os números.">
+  <meta property="og:image" content="https://erikafarias.com/aurum.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aurum Hall | Apresentação para Ivaneide">
+  <meta name="twitter:description" content="Ivaneide, montei essa apresentação completa do Aurum Hall pra você, com os números.">
+  <meta name="twitter:image" content="https://erikafarias.com/aurum.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-2: #162c52;
+      --gold: #c9a45c;
+      --gold-light: #e2c58a;
+      --cream: #faf6ee;
+      --sand: #efe5d3;
+      --ink: #22304a;
+      --muted: #68738a;
+      --white: #ffffff;
+      --line: rgba(15, 31, 61, 0.13);
+      --shadow: 0 24px 60px rgba(15, 31, 61, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "Hanken Grotesk", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: clamp(2.15rem, 5vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 { font-size: 1.35rem; }
+
+    p { margin: 0; }
+
+    .lead {
+      max-width: 720px;
+      margin-top: 22px;
+      color: #46536c;
+      font-size: 1.13rem;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--white);
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(90deg, rgba(7, 17, 35, 0.55) 0%, rgba(7, 17, 35, 0.32) 48%, rgba(7, 17, 35, 0.05) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.55), transparent 46%);
+    }
+
+    .hero-inner {
+      display: flex;
+      min-height: 92vh;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 44px 0 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: auto;
+      color: var(--white);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .brand span:last-child { color: var(--gold-light); }
+
+    .hero .eyebrow { color: var(--gold-light); }
+
+    .hero h1 {
+      max-width: 760px;
+      color: var(--white);
+      font-size: clamp(4.8rem, 14vw, 10.5rem);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 0.9;
+    }
+
+    .hero-subtitle {
+      margin-top: 10px;
+      color: var(--gold-light);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: clamp(1.15rem, 3vw, 1.8rem);
+      font-weight: 500;
+      letter-spacing: 0.48em;
+      text-transform: uppercase;
+    }
+
+    .hero-message {
+      max-width: 620px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      line-height: 1.4;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    section { padding: 96px 0; }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      gap: 48px;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+
+    .section-heading .lead { margin-top: 0; }
+
+    .split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 54px;
+      align-items: center;
+    }
+
+    .photo-card {
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      background: var(--sand);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+    }
+
+    .distance-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .distance {
+      padding: 22px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.62);
+    }
+
+    .distance strong {
+      display: block;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .distance span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.35;
+    }
+
+    .dark-section {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .dark-section h2,
+    .dark-section h3 { color: var(--white); }
+
+    .dark-section .lead { color: rgba(255, 255, 255, 0.74); }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      min-height: 210px;
+      padding: 28px;
+      border: 1px solid rgba(226, 197, 138, 0.25);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .feature h3 {
+      margin-bottom: 12px;
+      color: var(--gold-light);
+      font-size: 1.25rem;
+    }
+
+    .feature p { color: rgba(255, 255, 255, 0.78); }
+
+    .wide-photo {
+      margin-top: 46px;
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    .wide-photo img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+    }
+
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+
+    .type-card {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--gold);
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 14px 36px rgba(15, 31, 61, 0.08);
+    }
+
+    .type-card .label {
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .type-card .area {
+      margin-top: 14px;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .type-card .detail {
+      min-height: 52px;
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .type-card .from {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .type-card .price {
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .table-note {
+      margin: -26px 0 40px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .plan-card {
+      padding: 28px;
+      border-radius: 28px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .plan-card img {
+      width: 100%;
+      border-radius: 18px;
+      background: var(--sand);
+    }
+
+    .caption {
+      margin-top: 16px;
+      color: var(--muted);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .conditions {
+      background: var(--sand);
+    }
+
+    .condition-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .condition {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 26px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(15, 31, 61, 0.08);
+    }
+
+    .condition strong {
+      flex: 0 0 auto;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1.1;
+    }
+
+    .condition span { color: #4c5870; }
+
+    .condition-note {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .benefit {
+      overflow: hidden;
+      border-radius: 30px;
+      background: linear-gradient(120deg, var(--navy), var(--navy-2));
+      color: var(--white);
+      padding: clamp(34px, 6vw, 64px);
+      box-shadow: var(--shadow);
+    }
+
+    .benefit .eyebrow { color: var(--gold-light); }
+
+    .benefit h2 {
+      max-width: 850px;
+      color: var(--white);
+      font-size: clamp(2rem, 4.6vw, 3.6rem);
+    }
+
+    .benefit p {
+      max-width: 760px;
+      margin-top: 20px;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 1.08rem;
+    }
+
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 42px;
+    }
+
+    .doc {
+      padding: 24px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--white);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .doc::before {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 3px;
+      margin: 0 auto 16px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 44px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 30px;
+      border-radius: 22px;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .timeline-item strong {
+      display: block;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.65rem;
+      line-height: 1.12;
+    }
+
+    .timeline-item span {
+      display: block;
+      margin-top: 10px;
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .timeline-item p {
+      margin-top: 10px;
+      color: var(--muted);
+    }
+
+    .closing {
+      padding: 110px 0;
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .closing h2 {
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--white);
+    }
+
+    .closing .lead {
+      margin-right: auto;
+      margin-left: auto;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .whatsapp-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 36px;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .whatsapp-button:hover,
+    .whatsapp-button:focus {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .signature {
+      margin-top: 34px;
+      color: rgba(255, 255, 255, 0.7);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .signature strong {
+      display: block;
+      color: var(--white);
+      font-size: 1rem;
+      letter-spacing: 0.22em;
+    }
+
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+
+      .section-heading,
+      .split { grid-template-columns: 1fr; }
+
+      .section-heading { gap: 20px; }
+
+      .feature-grid,
+      .type-grid,
+      .timeline { grid-template-columns: 1fr; }
+
+      .condition-list { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .photo-card img { min-height: 320px; }
+
+      .wide-photo img { height: 340px; }
+
+      .brand span:last-child { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+
+      .container { width: min(100% - 28px, 1120px); }
+
+      .hero-inner {
+        min-height: 88vh;
+        padding-bottom: 44px;
+      }
+
+      .distance-grid { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: 1fr; }
+
+      .condition { flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-img" src="/aurum.jpg" alt="Aurum Hall, em Casa Forte, Recife">
+    <div class="container hero-inner">
+      <div class="brand">
+        <span>Erika Farias</span>
+        <span>Imóveis de alto padrão</span>
+      </div>
+
+      <p class="eyebrow">Casa Forte · Zona Norte · Recife</p>
+      <h1>AURUM HALL</h1>
+      <p class="hero-subtitle">FAMA · Casa Forte</p>
+      <p class="hero-message">Ivaneide, montei essa apresentação completa do Aurum pra você, com valores, fluxo e os números do investimento. Sei que seu filho questionou a ideia: manda essa página pra ele ver também.</p>
+      <div class="hero-meta" aria-label="Destaques do Aurum Hall">
+        <span>Apenas 22 unidades</span>
+        <span>3 suítes · 103 a 136 m²</span>
+        <span>A partir de R$ 1,47 mi</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="lugar-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">O lugar</p>
+          <h2 id="lugar-title">Casa Forte</h2>
+          <p class="lead">Um dos bairros mais tradicionais e valorizados da Zona Norte do Recife: arborizado, residencial e com tudo por perto. É o tipo de endereço que sustenta valor no longo prazo, porque quase não surgem lançamentos novos nele.</p>
+
+          <div class="distance-grid" aria-label="Referências do bairro">
+            <div class="distance">
+              <strong>No bairro</strong>
+              <span>Plaza Shopping Casa Forte</span>
+            </div>
+            <div class="distance">
+              <strong>5 min</strong>
+              <span>do Parque da Jaqueira</span>
+            </div>
+            <div class="distance">
+              <strong>No bairro</strong>
+              <span>Museu do Homem do Nordeste</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="photo-card" style="margin:0">
+          <img src="/aurum-2.jpg" alt="Aurum Hall, em Casa Forte">
+        </figure>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="empreendimento-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">O empreendimento</p>
+            <h2 id="empreendimento-title">Exclusivo por natureza</h2>
+          </div>
+          <p class="lead">Torre única com apenas 22 unidades, 2 por andar, da FAMA: construtora recifense com quase 40 anos de obras e Prêmio Ademi. Pouca oferta, padrão alto e um rooftop completo.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>22 unidades</h3>
+            <p>Torre única, 2 apartamentos por andar. Escassez real no bairro.</p>
+          </article>
+          <article class="feature">
+            <h3>Rooftop completo</h3>
+            <p>Terraço piscina, terraço gourmet, terraço wellness e deck molhado.</p>
+          </article>
+          <article class="feature">
+            <h3>Piscina aquecida</h3>
+            <p>No rooftop, com vista para o bairro.</p>
+          </article>
+          <article class="feature">
+            <h3>Wellness Studio</h3>
+            <p>Espaço de bem-estar e treino no topo do prédio.</p>
+          </article>
+          <article class="feature">
+            <h3>44 vagas</h3>
+            <p>2 vagas por unidade, em média, além de bicicletário.</p>
+          </article>
+          <article class="feature">
+            <h3>Terraço pet e horta</h3>
+            <p>Áreas comuns pensadas para a rotina de quem mora.</p>
+          </article>
+        </div>
+
+        <figure class="wide-photo" style="margin-left:0;margin-right:0">
+          <img src="/aurum-5.jpg" alt="Interior de unidade do Aurum Hall">
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="tipologias-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tipologias e valores</p>
+            <h2 id="tipologias-title">Os números</h2>
+          </div>
+          <p class="lead">Apartamentos de 3 suítes em plantas generosas, de 103 a 129 m², além de duplex de 136 m². Valores da tabela oficial de dezembro de 2026.</p>
+        </div>
+
+        <div class="type-grid">
+          <article class="type-card">
+            <p class="label">3 suítes</p>
+            <p class="area">105,70 m²</p>
+            <p class="detail">Unidades 501 e 601</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 1,47 mi</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">3 suítes</p>
+            <p class="area">103,25 m²</p>
+            <p class="detail">Unidades 901 e 1001</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 1,51 mi</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">3 suítes</p>
+            <p class="area">129,37 m²</p>
+            <p class="detail">Unidades 101 a 301</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 1,71 mi</p>
+          </article>
+        </div>
+
+        <p class="table-note">Na unidade de entrada (105,70 m²), o metro quadrado sai por cerca de R$ 13,9 mil, em um bairro onde imóvel pronto e bem localizado costuma ser negociado acima disso. Valores conferidos na tabela oficial FAMA de dezembro de 2026; disponibilidade a confirmar na reserva.</p>
+      </div>
+    </section>
+
+    <section class="conditions" aria-labelledby="condicoes-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Condições</p>
+            <h2 id="condicoes-title">Fluxo de pagamento</h2>
+          </div>
+          <p class="lead">Na tabela padrão, só 27% do valor é pago durante a obra. Os 73% restantes vão para o financiamento, já com o imóvel pronto e valorizado. Abaixo, o fluxo completo da unidade de 105,70 m² (R$ 1,47 mi).</p>
+        </div>
+
+        <div class="condition-list">
+          <div class="condition">
+            <strong>R$ 29.400</strong>
+            <span><b>Sinal</b> · 2% na reserva</span>
+          </div>
+          <div class="condition">
+            <strong>3x R$ 29.400</strong>
+            <span><b>Em 30, 60 e 90 dias</b> · 2% cada</span>
+          </div>
+          <div class="condition">
+            <strong>24x R$ 5.512,50</strong>
+            <span><b>Mensais</b> · 9% durante a obra</span>
+          </div>
+          <div class="condition">
+            <strong>4x R$ 40.425</strong>
+            <span><b>Intercaladas semestrais</b> · 10%</span>
+          </div>
+          <div class="condition">
+            <strong>R$ 1.073.100</strong>
+            <span><b>Financiamento</b> · 73% na entrega</span>
+          </div>
+          <div class="condition">
+            <strong>27%</strong>
+            <span><b>Total durante a obra</b> · R$ 396.900 diluídos</span>
+          </div>
+        </div>
+
+        <p class="condition-note">Fluxo da tabela padrão FAMA (27/73), dezembro de 2026, referente à unidade 501. Outras unidades têm o mesmo desenho, com valores proporcionais.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="beneficio-title">
+      <div class="container">
+        <div class="benefit">
+          <p class="eyebrow">O raciocínio do investimento</p>
+          <h2 id="beneficio-title">Por que o Aurum faz sentido</h2>
+          <p>Casa Forte quase não recebe lançamentos novos, e este tem só 22 unidades: oferta pequena em bairro consolidado é a combinação que historicamente sustenta preço. Você entra na tabela de lançamento, paga só 27% durante a obra e financia o restante com o imóvel pronto. E é um bem que a família pode usar, alugar ou vender, com liquidez de endereço nobre no Recife.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="documentacao-title" style="padding-top:24px">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Reserva</p>
+            <h2 id="documentacao-title">Documentação necessária</h2>
+          </div>
+          <p class="lead">Para reservar uma unidade, separe os documentos abaixo. Com a documentação e o sinal, a unidade fica garantida nas condições da tabela.</p>
+        </div>
+
+        <div class="docs-grid" aria-label="Documentos necessários para a reserva">
+          <div class="doc">RG</div>
+          <div class="doc">CPF</div>
+          <div class="doc">Comprovante de residência</div>
+          <div class="doc">Comprovante de renda</div>
+          <div class="doc">Certidão de estado civil</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="container">
+      <p class="eyebrow">Próximo passo</p>
+      <h2>Vamos fazer uma ligação com seu filho junto? Mostro os números pra ele também.</h2>
+      <p class="lead">Uma conversa rápida, sem compromisso, pra vocês avaliarem juntos com a apresentação na mão. Amanhã de manhã ou no fim da tarde, o que ficar melhor.</p>
+      <a class="whatsapp-button" href="https://wa.me/5581997590088?text=Oi%2C%20Erika!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20Aurum%20Hall%20e%20quero%20conversar." target="_blank" rel="noopener">Falar com Erika no WhatsApp · (81) 99759-0088</a>
+      <p class="signature"><strong>Erika Farias</strong>Aurum Hall · Casa Forte · Recife/PE</p>
+    </div>
+  </footer>
+</body>
+</html>
