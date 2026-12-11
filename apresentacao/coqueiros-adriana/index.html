@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Costa dos Coqueiros · Carneiros — Apresentação para Adriana</title>
+  <meta name="description" content="Adriana, montei a apresentação completa do Costa dos Coqueiros pra você, com a disponibilidade atualizada de dezembro.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Costa dos Coqueiros — Praia dos Carneiros">
+  <meta property="og:description" content="Empreendimento da DUE em Carneiros, em obras. Apartamentos de 2 quartos com vista para a piscina a partir de R$ 637 mil.">
+  <meta property="og:url" content="https://erikafarias.com/apresentacao/coqueiros-adriana/">
+  <meta property="og:image" content="https://erikafarias.com/apresentacao/coqueiros-adriana/capa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Costa dos Coqueiros — Praia dos Carneiros">
+  <meta name="twitter:description" content="Empreendimento da DUE em Carneiros, em obras. Apartamentos de 2 quartos com vista para a piscina a partir de R$ 637 mil.">
+  <meta name="twitter:image" content="https://erikafarias.com/apresentacao/coqueiros-adriana/capa.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-2: #162c52;
+      --gold: #c9a45c;
+      --gold-light: #e2c58a;
+      --cream: #faf6ee;
+      --sand: #efe5d3;
+      --ink: #22304a;
+      --muted: #68738a;
+      --white: #ffffff;
+      --line: rgba(15, 31, 61, 0.13);
+      --shadow: 0 24px 60px rgba(15, 31, 61, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "Hanken Grotesk", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: clamp(2.15rem, 5vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 { font-size: 1.35rem; }
+
+    p { margin: 0; }
+
+    .lead {
+      max-width: 720px;
+      margin-top: 22px;
+      color: #46536c;
+      font-size: 1.13rem;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--white);
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(90deg, rgba(7, 17, 35, 0.55) 0%, rgba(7, 17, 35, 0.32) 48%, rgba(7, 17, 35, 0.05) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.55), transparent 46%);
+    }
+
+    .hero-inner {
+      display: flex;
+      min-height: 92vh;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 44px 0 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: auto;
+      color: var(--white);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .brand span:last-child { color: var(--gold-light); }
+
+    .hero .eyebrow { color: var(--gold-light); }
+
+    .hero h1 {
+      max-width: 900px;
+      color: var(--white);
+      font-size: clamp(2.7rem, 8vw, 5.6rem);
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      line-height: 0.98;
+    }
+
+    .hero-message {
+      max-width: 640px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+      line-height: 1.45;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    section { padding: 96px 0; }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      gap: 48px;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+
+    .section-heading .lead { margin-top: 0; }
+
+    .dark-section {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .dark-section h2,
+    .dark-section h3 { color: var(--white); }
+
+    .dark-section .lead { color: rgba(255, 255, 255, 0.74); }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      min-height: 210px;
+      padding: 28px;
+      border: 1px solid rgba(226, 197, 138, 0.25);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .feature h3 {
+      margin-bottom: 12px;
+      color: var(--gold-light);
+      font-size: 1.25rem;
+    }
+
+    .feature p { color: rgba(255, 255, 255, 0.78); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .gallery-grid figure {
+      margin: 0;
+      overflow: hidden;
+      border-radius: 22px;
+      background: var(--sand);
+      box-shadow: 0 14px 36px rgba(15, 31, 61, 0.10);
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .gallery-grid figcaption {
+      padding: 12px 16px;
+      color: var(--muted);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+
+    .type-card {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--gold);
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 14px 36px rgba(15, 31, 61, 0.08);
+    }
+
+    .type-card .label {
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .type-card .area {
+      margin-top: 14px;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .type-card .detail {
+      min-height: 52px;
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .type-card .from {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .type-card .price {
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .type-card.featured {
+      background: var(--navy);
+      border-color: var(--navy);
+      border-top-color: var(--gold);
+    }
+
+    .type-card.featured .area { color: var(--white); }
+
+    .type-card.featured .detail { color: rgba(255, 255, 255, 0.75); }
+
+    .type-card.featured .from { color: var(--gold-light); }
+
+    .type-card.featured .price { color: var(--gold-light); }
+
+    .table-note {
+      margin: -26px 0 40px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .plan-card {
+      padding: 28px;
+      border-radius: 28px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .plan-card img {
+      width: 100%;
+      border-radius: 18px;
+      background: var(--sand);
+    }
+
+    .caption {
+      margin-top: 16px;
+      color: var(--muted);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .conditions {
+      background: var(--sand);
+    }
+
+    .condition-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .condition {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 26px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(15, 31, 61, 0.08);
+    }
+
+    .condition strong {
+      flex: 0 0 auto;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1.1;
+    }
+
+    .condition span { color: #4c5870; }
+
+    .condition-note {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 42px;
+    }
+
+    .doc {
+      padding: 24px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--white);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .doc::before {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 3px;
+      margin: 0 auto 16px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .closing {
+      padding: 110px 0;
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .closing h2 {
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--white);
+    }
+
+    .closing .lead {
+      margin-right: auto;
+      margin-left: auto;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .whatsapp-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 36px;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .whatsapp-button:hover,
+    .whatsapp-button:focus {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .signature {
+      margin-top: 34px;
+      color: rgba(255, 255, 255, 0.7);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .signature strong {
+      display: block;
+      color: var(--white);
+      font-size: 1rem;
+      letter-spacing: 0.22em;
+    }
+
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+
+      .section-heading { grid-template-columns: 1fr; gap: 20px; }
+
+      .feature-grid,
+      .type-grid { grid-template-columns: 1fr; }
+
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .condition-list { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .brand span:last-child { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+
+      .container { width: min(100% - 28px, 1120px); }
+
+      .hero-inner {
+        min-height: 88vh;
+        padding-bottom: 44px;
+      }
+
+      .gallery-grid { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: 1fr; }
+
+      .condition { flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-img" src="capa.jpg" alt="Costa dos Coqueiros, na Praia dos Carneiros">
+    <div class="container hero-inner">
+      <div class="brand">
+        <span>Erika Farias</span>
+        <span>Imóveis de alto padrão no litoral</span>
+      </div>
+
+      <p class="eyebrow">Praia dos Carneiros · Tamandaré, PE</p>
+      <h1>Costa dos Coqueiros</h1>
+      <p class="hero-message">Empreendimento da DUE Incorporadora em Carneiros, em obras, com 7 torres ao redor de um complexo de piscinas. As torres 01, 02 e 03 são de 2 quartos; as demais, studios.</p>
+      <div class="hero-meta" aria-label="Destaques do Costa dos Coqueiros">
+        <span>DUE Incorporadora</span>
+        <span>Em obras</span>
+        <span>Complexo de piscinas</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="pessoal-title">
+      <div class="container">
+        <p class="eyebrow">Para você</p>
+        <h2 id="pessoal-title">Oi, Adriana!</h2>
+        <p class="lead">Você gostou do Costa dos Coqueiros, então montei a apresentação completa dele pra você, com a disponibilidade atualizada de dezembro. Olha com calma e me fala o que achou.</p>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="empreendimento-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">O empreendimento</p>
+            <h2 id="empreendimento-title">Carneiros, do seu jeito</h2>
+          </div>
+          <p class="lead">Sete torres distribuídas ao redor de um complexo de piscinas, na Praia dos Carneiros, com opções de 2 quartos e studios.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Em obras</h3>
+            <p>Entrega prevista para 2029.</p>
+          </article>
+          <article class="feature">
+            <h3>7 torres</h3>
+            <p>3 torres de 2 quartos (01, 02 e 03) e 4 de studios.</p>
+          </article>
+          <article class="feature">
+            <h3>Complexo de piscinas</h3>
+            <p>No centro do condomínio, entre as torres.</p>
+          </article>
+          <article class="feature">
+            <h3>Vista para a piscina</h3>
+            <p>Nas unidades de 2 quartos disponíveis.</p>
+          </article>
+          <article class="feature">
+            <h3>Financiamento na planta</h3>
+            <p>Modelo de compra direto com financiamento pela Caixa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="galeria-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Galeria</p>
+            <h2 id="galeria-title">Conheça o projeto</h2>
+          </div>
+          <p class="lead">Imagens do Costa dos Coqueiros e do seu complexo de piscinas.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure>
+            <img src="/coq-f14.jpg" alt="Costa dos Coqueiros">
+            <figcaption>Costa dos Coqueiros</figcaption>
+          </figure>
+          <figure>
+            <img src="/coq-f15.jpg" alt="Costa dos Coqueiros">
+            <figcaption>Costa dos Coqueiros</figcaption>
+          </figure>
+          <figure>
+            <img src="/coq-f16.jpg" alt="Costa dos Coqueiros">
+            <figcaption>Costa dos Coqueiros</figcaption>
+          </figure>
+          <figure>
+            <img src="/coq-f17.jpg" alt="Costa dos Coqueiros">
+            <figcaption>Costa dos Coqueiros</figcaption>
+          </figure>
+          <figure>
+            <img src="/coq-f18.jpg" alt="Costa dos Coqueiros">
+            <figcaption>Costa dos Coqueiros</figcaption>
+          </figure>
+          <figure>
+            <img src="/coq-f19.jpg" alt="Costa dos Coqueiros">
+            <figcaption>Costa dos Coqueiros</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tipologias-title" style="padding-top:24px">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tipologias</p>
+            <h2 id="tipologias-title">Valores e disponibilidade</h2>
+          </div>
+          <p class="lead">A opção em destaque é a que você procura: 2 quartos com vista para a piscina.</p>
+        </div>
+
+        <div class="type-grid">
+          <article class="type-card featured">
+            <p class="label">2 quartos tipo</p>
+            <p class="area">45,34 m²</p>
+            <p class="detail">Vista para a piscina · Torres 01, 02 e 03</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 637 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">2 quartos térreo garden</p>
+            <p class="area">79,12 m²</p>
+            <p class="detail">Com área externa privativa</p>
+            <p class="from">De</p>
+            <p class="price">R$ 926 a 969 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">Studio</p>
+            <p class="area">24,96 m²</p>
+            <p class="detail">Torres 04 a 07</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 370 mil</p>
+          </article>
+        </div>
+
+        <p class="table-note">Metragens, valores e disponibilidade conferidos na tabela oficial de vendas da DUE (dezembro/2026): 6 unidades de 2 quartos disponíveis nas Torres 01, 02 e 03.</p>
+
+        <figure class="plan-card" style="margin:0">
+          <img src="/coq-p36.jpg" alt="Planta do apartamento de 2 quartos tipo do Costa dos Coqueiros">
+          <figcaption class="caption">Planta do apartamento de 2 quartos tipo · 45,34 m²</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="conditions" aria-labelledby="condicoes-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Condições</p>
+            <h2 id="condicoes-title">Financiamento na planta</h2>
+          </div>
+          <p class="lead">Reserva pelo Pix e o saldo pelo financiamento na planta, pela Caixa Econômica Federal.</p>
+        </div>
+
+        <div class="condition-list">
+          <div class="condition">
+            <strong>1%</strong>
+            <span><b>Reserva pelo Pix</b> · R$ 6.370</span>
+          </div>
+          <div class="condition">
+            <strong>4%</strong>
+            <span><b>Contrato</b></span>
+          </div>
+          <div class="condition">
+            <strong>30 dias</strong>
+            <span><b>Parcela em 30 dias</b></span>
+          </div>
+          <div class="condition">
+            <strong>Caixa</strong>
+            <span><b>Saldo pelo financiamento na planta</b> · Caixa Econômica Federal</span>
+          </div>
+          <div class="condition">
+            <strong>INCC</strong>
+            <span><b>Correção</b> · pelo INCC até a assinatura do financiamento</span>
+          </div>
+        </div>
+
+        <p class="condition-note">Condições da tabela oficial de vendas da DUE (dezembro/2026). Disponibilidade das unidades sujeita a confirmação na reserva.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="documentacao-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Reserva</p>
+            <h2 id="documentacao-title">Documentação para reservar</h2>
+          </div>
+          <p class="lead">Para reservar a sua unidade, separe os documentos abaixo. Com a documentação e o Pix de reserva, sua unidade fica garantida nas condições da tabela vigente.</p>
+        </div>
+
+        <div class="docs-grid" aria-label="Documentos necessários para a reserva">
+          <div class="doc">RG</div>
+          <div class="doc">CPF</div>
+          <div class="doc">Comprovante de residência</div>
+          <div class="doc">Comprovante de renda</div>
+          <div class="doc">Certidão de estado civil</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="container">
+      <p class="eyebrow">Próximo passo</p>
+      <h2>Vamos marcar uma reunião? Te mostro as unidades disponíveis no projeto.</h2>
+      <p class="lead">Uma ligação ou videochamada rápida, no melhor horário para você, para você escolher torre e andar com calma e tirar todas as dúvidas.</p>
+      <a class="whatsapp-button" href="https://wa.me/5581997590088?text=Oi%2C%20Erika!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20Costa%20dos%20Coqueiros%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Falar com Erika no WhatsApp · (81) 99759-0088</a>
+      <p class="signature"><strong>Erika Farias</strong>Corretora de imóveis · Hub Nogueira · WhatsApp (81) 99759-0088</p>
+    </div>
+  </footer>
+</body>
+</html>
