@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habitá Home Resort | Presentación para Jimena</title>
+  <meta name="description" content="Jimena, preparé esta presentación del Habitá para vos. Conocé el emprendimiento en Praia do Cupe, Porto de Galinhas.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Habitá Home Resort | Presentación para Jimena">
+  <meta property="og:description" content="Jimena, preparé esta presentación del Habitá para vos.">
+  <meta property="og:image" content="https://erikafarias.com/apresentacao/habita-jimena/capa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Habitá Home Resort | Presentación para Jimena">
+  <meta name="twitter:description" content="Jimena, preparé esta presentación del Habitá para vos.">
+  <meta name="twitter:image" content="https://erikafarias.com/apresentacao/habita-jimena/capa.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-2: #162c52;
+      --gold: #c9a45c;
+      --gold-light: #e2c58a;
+      --cream: #faf6ee;
+      --sand: #efe5d3;
+      --ink: #22304a;
+      --muted: #68738a;
+      --white: #ffffff;
+      --line: rgba(15, 31, 61, 0.13);
+      --shadow: 0 24px 60px rgba(15, 31, 61, 0.16);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font-family: "Hanken Grotesk", Arial, sans-serif; font-size: 17px; line-height: 1.65; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    .container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .eyebrow { margin: 0 0 14px; color: var(--gold); font-family: "Jost", Arial, sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; }
+    h1, h2, h3 { margin: 0; color: var(--navy); font-family: "Jost", Arial, sans-serif; font-weight: 600; line-height: 1.08; }
+    h2 { font-size: clamp(2.15rem, 5vw, 4rem); letter-spacing: -0.035em; }
+    h3 { font-size: 1.35rem; }
+    p { margin: 0; }
+    .lead { max-width: 720px; margin-top: 22px; color: #46536c; font-size: 1.13rem; }
+    .hero { position: relative; min-height: 92vh; overflow: hidden; background: var(--navy); color: var(--white); isolation: isolate; }
+    .hero-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+    .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(7, 17, 35, 0.55) 0%, rgba(7, 17, 35, 0.32) 48%, rgba(7, 17, 35, 0.05) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.55), transparent 46%); }
+    .hero-inner { display: flex; min-height: 92vh; flex-direction: column; justify-content: flex-end; padding: 44px 0 64px; }
+    .brand { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: auto; color: var(--white); font-family: "Jost", Arial, sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+    .brand span:last-child { color: var(--gold-light); }
+    .hero .eyebrow { color: var(--gold-light); }
+    .hero h1 { max-width: 760px; color: var(--white); font-size: clamp(4.8rem, 14vw, 10.5rem); font-weight: 600; letter-spacing: 0.08em; line-height: 0.9; }
+    .hero-subtitle { margin-top: 10px; color: var(--gold-light); font-family: "Jost", Arial, sans-serif; font-size: clamp(1.15rem, 3vw, 1.8rem); font-weight: 500; letter-spacing: 0.48em; text-transform: uppercase; }
+    .hero-message { max-width: 620px; margin-top: 30px; color: rgba(255, 255, 255, 0.92); font-size: clamp(1.25rem, 3vw, 1.65rem); line-height: 1.4; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; color: rgba(255, 255, 255, 0.78); font-family: "Jost", Arial, sans-serif; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+    section { padding: 96px 0; }
+    .section-heading { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr); gap: 48px; align-items: end; margin-bottom: 48px; }
+    .section-heading .lead { margin-top: 0; }
+    .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 54px; align-items: center; }
+    .photo-card { overflow: hidden; border-radius: 28px; box-shadow: var(--shadow); background: var(--sand); }
+    .photo-card img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; }
+    .distance-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px; }
+    .distance { padding: 22px 18px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, 0.62); }
+    .distance strong { display: block; color: var(--navy); font-family: "Jost", Arial, sans-serif; font-size: 1.55rem; line-height: 1; }
+    .distance span { display: block; margin-top: 8px; color: var(--muted); font-size: 0.92rem; line-height: 1.35; }
+    .dark-section { background: var(--navy); color: var(--white); }
+    .dark-section h2, .dark-section h3 { color: var(--white); }
+    .dark-section .lead { color: rgba(255, 255, 255, 0.74); }
+    .feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .feature { min-height: 210px; padding: 28px; border: 1px solid rgba(226, 197, 138, 0.25); border-radius: 22px; background: rgba(255, 255, 255, 0.055); }
+    .feature h3 { margin-bottom: 12px; color: var(--gold-light); font-size: 1.25rem; }
+    .feature p { color: rgba(255, 255, 255, 0.78); }
+    .wide-photo { margin-top: 46px; overflow: hidden; border-radius: 28px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25); }
+    .wide-photo img { width: 100%; height: 480px; object-fit: cover; }
+    .type-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 44px; }
+    .type-card { padding: 30px; border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 22px; background: var(--white); box-shadow: 0 14px 36px rgba(15, 31, 61, 0.08); }
+    .type-card .label { color: var(--gold); font-family: "Jost", Arial, sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+    .type-card .area { margin-top: 14px; color: var(--navy); font-family: "Jost", Arial, sans-serif; font-size: 1.45rem; font-weight: 600; line-height: 1.2; }
+    .type-card .detail { min-height: 52px; margin-top: 8px; color: var(--muted); }
+    .type-card .from { margin-top: 24px; color: var(--muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+    .type-card .price { color: var(--navy); font-family: "Jost", Arial, sans-serif; font-size: 2rem; font-weight: 700; line-height: 1.1; }
+    .type-card .price-usd { color: var(--gold); font-family: "Jost", Arial, sans-serif; font-size: 1.15rem; font-weight: 600; }
+    .table-note { margin: -26px 0 40px; color: var(--muted); font-size: 0.92rem; }
+    .plan-card { padding: 28px; border-radius: 28px; background: var(--white); box-shadow: var(--shadow); margin-bottom: 26px; }
+    .plan-card img { width: 100%; border-radius: 18px; background: var(--sand); }
+    .caption { margin-top: 16px; color: var(--muted); font-family: "Jost", Arial, sans-serif; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-align: center; text-transform: uppercase; }
+    .conditions { background: var(--sand); }
+    .option-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .option-card { padding: 30px; border-radius: 22px; background: var(--white); border: 1px solid rgba(15, 31, 61, 0.08); box-shadow: 0 14px 36px rgba(15, 31, 61, 0.08); }
+    .option-card .label { color: var(--gold); font-family: "Jost", Arial, sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+    .option-card ul { margin: 18px 0 0; padding: 0; list-style: none; }
+    .option-card li { padding: 10px 0; border-top: 1px solid var(--line); color: #4c5870; }
+    .option-card li strong { color: var(--navy); }
+    .condition-note { margin-top: 26px; color: var(--muted); font-size: 0.96rem; }
+    .docs-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 42px; }
+    .doc { padding: 24px 18px; border: 1px solid var(--line); border-radius: 18px; background: var(--white); color: var(--navy); font-family: "Jost", Arial, sans-serif; font-weight: 600; text-align: center; }
+    .doc::before { content: ""; display: block; width: 34px; height: 3px; margin: 0 auto 16px; border-radius: 999px; background: var(--gold); }
+    .timeline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 44px; }
+    .timeline-item { position: relative; padding: 30px; border-radius: 22px; background: var(--white); border: 1px solid var(--line); }
+    .timeline-item strong { display: block; color: var(--navy); font-family: "Jost", Arial, sans-serif; font-size: 1.65rem; line-height: 1.12; }
+    .timeline-item span { display: block; margin-top: 10px; color: var(--gold); font-family: "Jost", Arial, sans-serif; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+    .timeline-item p { margin-top: 10px; color: var(--muted); }
+    .closing { padding: 110px 0; background: var(--navy); color: var(--white); text-align: center; }
+    .closing h2 { max-width: 860px; margin: 0 auto; color: var(--white); }
+    .closing .lead { margin-right: auto; margin-left: auto; color: rgba(255, 255, 255, 0.76); }
+    .whatsapp-button { display: inline-flex; align-items: center; justify-content: center; margin-top: 36px; padding: 16px 26px; border-radius: 999px; background: var(--gold); color: var(--navy); font-family: "Jost", Arial, sans-serif; font-weight: 700; letter-spacing: 0.02em; text-decoration: none; transition: transform 0.2s ease, background 0.2s ease; }
+    .whatsapp-button:hover, .whatsapp-button:focus { background: var(--gold-light); transform: translateY(-2px); }
+    .signature { margin-top: 34px; color: rgba(255, 255, 255, 0.7); font-family: "Jost", Arial, sans-serif; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; }
+    .signature strong { display: block; color: var(--white); font-size: 1rem; letter-spacing: 0.22em; }
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+      .section-heading, .split { grid-template-columns: 1fr; }
+      .section-heading { gap: 20px; }
+      .feature-grid, .type-grid, .option-grid, .timeline { grid-template-columns: 1fr; }
+      .docs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .photo-card img { min-height: 320px; }
+      .wide-photo img { height: 340px; }
+      .brand span:last-child { display: none; }
+    }
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+      .container { width: min(100% - 28px, 1120px); }
+      .hero-inner { min-height: 88vh; padding-bottom: 44px; }
+      .distance-grid { grid-template-columns: 1fr; }
+      .docs-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-img" src="capa.jpg" alt="Habitá Home Resort, en Praia do Cupe">
+    <div class="container hero-inner">
+      <div class="brand">
+        <span>Erika Farias</span>
+        <span>Propiedades de alto estándar en la costa de Brasil</span>
+      </div>
+
+      <p class="eyebrow">Praia do Cupe · Porto de Galinhas · Pernambuco</p>
+      <h1>HABITÁ</h1>
+      <p class="hero-subtitle">Home Resort</p>
+      <p class="hero-message">Jimena, preparé esta presentación del Habitá para vos.</p>
+      <div class="hero-meta" aria-label="Destacados del Habitá">
+        <span>Home resort en Praia do Cupe</span>
+        <span>Tipologías de 3 y 4 dormitorios</span>
+        <span>Entrega en 2030</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="lugar-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">El lugar</p>
+          <h2 id="lugar-title">Praia do Cupe</h2>
+          <p class="lead">Una de las playas más buscadas de Porto de Galinhas, en el litoral sur de Pernambuco. El Habitá es un home resort pensado para disfrutar en familia: estructura completa de ocio y servicios, a pasos del mar.</p>
+
+          <div class="distance-grid" aria-label="Destacados de la ubicación">
+            <div class="distance">
+              <strong>Cupe</strong>
+              <span>Playa de Porto de Galinhas, en Ipojuca/PE</span>
+            </div>
+            <div class="distance">
+              <strong>Home resort</strong>
+              <span>Estructura de ocio completa dentro del emprendimiento</span>
+            </div>
+            <div class="distance">
+              <strong>2030</strong>
+              <span>Entrega prevista de las llaves</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="photo-card" style="margin:0">
+          <img src="/habita-2.jpg" alt="Praia do Cupe, en Porto de Galinhas">
+        </figure>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="empreendimento-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">El emprendimiento</p>
+            <h2 id="empreendimento-title">Pensado para la familia</h2>
+          </div>
+          <p class="lead">Unidades amplias, balcones generosos y la tecnología DUE Smart en cada detalle, para usar todo el año o recibir a la familia y amigos.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Super balcones DUE</h3>
+            <p>En la tipología de 3 dormitorios, el balcón gourmet tiene 10,50 m².</p>
+          </article>
+          <article class="feature">
+            <h3>DUE Smart</h3>
+            <p>Cerradura electrónica en el acceso principal de las unidades.</p>
+          </article>
+          <article class="feature">
+            <h3>Conectividad</h3>
+            <p>Tomas USB-C en los dormitorios y wi-fi en las áreas comunes.</p>
+          </article>
+        </div>
+
+        <figure class="wide-photo" style="margin-left:0;margin-right:0">
+          <img src="/habita-3.jpg" alt="Áreas del Habitá Home Resort">
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="tipologias-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tipologías</p>
+            <h2 id="tipologias-title">3 y 4 dormitorios</h2>
+          </div>
+          <p class="lead">Las dos tipologías que me pediste, con los valores de referencia de la tabla oficial y el plano tipo de cada una.</p>
+        </div>
+
+        <div class="type-grid">
+          <article class="type-card">
+            <p class="label">3 dormitorios</p>
+            <p class="area">80 m²</p>
+            <p class="detail">2 suites · 2 cocheras · balcón gourmet de 10,50 m²</p>
+            <p class="from">Desde</p>
+            <p class="price">R$ 1.395.000</p>
+            <p class="price-usd">≈ US$ 243 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">4 dormitorios</p>
+            <p class="area">110,29 m²</p>
+            <p class="detail">La tipología de la propuesta 40/60 a DUE</p>
+            <p class="from">Desde</p>
+            <p class="price">R$ 1.966.000</p>
+            <p class="price-usd">≈ US$ 342 mil</p>
+          </article>
+        </div>
+
+        <p class="table-note">Valores de referencia de la tabla oficial del Habitá. Conversión de referencia: US$ 1 = R$ 5,75 (13/12/2026). Disponibilidad sujeta a confirmación en el momento de la reserva.</p>
+
+        <figure class="plan-card" style="margin-left:0;margin-right:0">
+          <img src="/hab-p52.jpg" alt="Plano tipo de 3 dormitorios del Habitá, 80 m²">
+          <figcaption class="caption">Plano tipo · 3 dormitorios · 80 m²</figcaption>
+        </figure>
+
+        <figure class="plan-card" style="margin-left:0;margin-right:0">
+          <img src="/hab-p50.jpg" alt="Plano tipo de 4 dormitorios del Habitá, 110,29 m²">
+          <figcaption class="caption">Plano tipo · 4 dormitorios · 110,29 m²</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="conditions" aria-labelledby="condicoes-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Condiciones</p>
+            <h2 id="condicoes-title">Propuesta 40/60 a DUE</h2>
+          </div>
+          <p class="lead">Para el de 4 dormitorios, la propuesta que presentamos a DUE: 40% durante la obra y 60% a la entrega de las llaves, sin financiación bancaria. Tres formas de armar el 40%:</p>
+        </div>
+
+        <div class="option-grid">
+          <article class="option-card">
+            <p class="label">Opción 1</p>
+            <ul>
+              <li><strong>Seña:</strong> US$ 34.191 (10%)</li>
+              <li><strong>48 cuotas mensuales:</strong> US$ 2.137</li>
+              <li><strong>A las llaves:</strong> US$ 205.148 (60%)</li>
+            </ul>
+          </article>
+
+          <article class="option-card">
+            <p class="label">Opción 2</p>
+            <ul>
+              <li><strong>Seña:</strong> US$ 68.383 (20%)</li>
+              <li><strong>48 cuotas mensuales:</strong> US$ 1.425</li>
+              <li><strong>A las llaves:</strong> US$ 205.148 (60%)</li>
+            </ul>
+          </article>
+
+          <article class="option-card">
+            <p class="label">Opción 3</p>
+            <ul>
+              <li><strong>Reserva:</strong> US$ 3.419 (1%)</li>
+              <li><strong>Seña:</strong> US$ 30.772 (9%)</li>
+              <li><strong>48 cuotas mensuales:</strong> US$ 997</li>
+              <li><strong>8 semestrales:</strong> US$ 6.838</li>
+              <li><strong>A las llaves:</strong> US$ 205.148 (60%)</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="condition-note">Valores en dólares de referencia sobre el total de US$ 341.913 (4 dormitorios). La propuesta queda sujeta a la aprobación de DUE. Si elegís el de 3 dormitorios, presentamos la propuesta a DUE con la misma estructura de pago durante la obra, también sujeta a aprobación.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="documentacao-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Reserva</p>
+            <h2 id="documentacao-title">Documentación necesaria</h2>
+          </div>
+          <p class="lead">Para reservar la unidad y presentar la propuesta a DUE, necesito que me envíes estos documentos:</p>
+        </div>
+
+        <div class="docs-grid" aria-label="Documentos necesarios">
+          <div class="doc">Pasaporte</div>
+          <div class="doc">Comprobante de domicilio</div>
+          <div class="doc">Comprobante de ingresos</div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <strong>Paso 1</strong>
+            <span>Elegís la opción</span>
+            <p>Me confirmás la tipología (3 o 4 dormitorios) y, en el de 4, cuál de las tres opciones te queda más cómoda.</p>
+          </article>
+          <article class="timeline-item">
+            <strong>Paso 2</strong>
+            <span>Me enviás la documentación</span>
+            <p>Pasaporte, comprobante de domicilio y comprobante de ingresos, por WhatsApp o e-mail.</p>
+          </article>
+          <article class="timeline-item">
+            <strong>Paso 3</strong>
+            <span>Presentamos la propuesta</span>
+            <p>Armo la propuesta y la presento a DUE para su aprobación, con tu unidad reservada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="container">
+      <p class="eyebrow">Próximo paso</p>
+      <h2>¿Coordinamos una videollamada? Te muestro el proyecto y resolvemos la propuesta juntas.</h2>
+      <p class="lead">Una llamada rápida, en el horario que te quede mejor, para elegir la tipología y la opción de pago.</p>
+      <a class="whatsapp-button" href="https://wa.me/5581997590088?text=Hola%2C%20Erika!%20Vi%20la%20presentaci%C3%B3n%20del%20Habit%C3%A1%20y%20quiero%20coordinar%20la%20videollamada." target="_blank" rel="noopener">Hablar con Erika por WhatsApp · +55 81 99759-0088</a>
+      <p class="signature"><strong>Erika Farias</strong>Habitá Home Resort · Praia do Cupe · Porto de Galinhas/PE</p>
+    </div>
+  </footer>
+</body>
+</html>
