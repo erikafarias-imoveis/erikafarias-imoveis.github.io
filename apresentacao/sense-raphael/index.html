@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sense Beach Hall | Apresentação para Raphael</title>
+  <meta name="description" content="Raphael, preparei essa apresentação do Sense Beach Hall pra você. Conheça o pré-lançamento pé na areia da FAMA em Burgalhau, Maragogi.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sense Beach Hall | Apresentação para Raphael">
+  <meta property="og:description" content="Raphael, preparei essa apresentação do Sense Beach Hall pra você.">
+  <meta property="og:image" content="https://erikafarias.com/apresentacao/sense-raphael/capa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sense Beach Hall | Apresentação para Raphael">
+  <meta name="twitter:description" content="Raphael, preparei essa apresentação do Sense Beach Hall pra você.">
+  <meta name="twitter:image" content="https://erikafarias.com/apresentacao/sense-raphael/capa.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-2: #162c52;
+      --gold: #c9a45c;
+      --gold-light: #e2c58a;
+      --cream: #faf6ee;
+      --sand: #efe5d3;
+      --ink: #22304a;
+      --muted: #68738a;
+      --white: #ffffff;
+      --line: rgba(15, 31, 61, 0.13);
+      --shadow: 0 24px 60px rgba(15, 31, 61, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "Hanken Grotesk", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: clamp(2.15rem, 5vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    h3 { font-size: 1.35rem; }
+
+    p { margin: 0; }
+
+    .lead {
+      max-width: 720px;
+      margin-top: 22px;
+      color: #46536c;
+      font-size: 1.13rem;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--white);
+      isolation: isolate;
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(90deg, rgba(7, 17, 35, 0.55) 0%, rgba(7, 17, 35, 0.32) 48%, rgba(7, 17, 35, 0.05) 100%), linear-gradient(0deg, rgba(7, 17, 35, 0.55), transparent 46%);
+    }
+
+    .hero-inner {
+      display: flex;
+      min-height: 92vh;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 44px 0 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: auto;
+      color: var(--white);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .brand span:last-child { color: var(--gold-light); }
+
+    .hero .eyebrow { color: var(--gold-light); }
+
+    .hero h1 {
+      max-width: 760px;
+      color: var(--white);
+      font-size: clamp(4.8rem, 14vw, 10.5rem);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 0.9;
+    }
+
+    .hero-subtitle {
+      margin-top: 10px;
+      color: var(--gold-light);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: clamp(1.15rem, 3vw, 1.8rem);
+      font-weight: 500;
+      letter-spacing: 0.48em;
+      text-transform: uppercase;
+    }
+
+    .hero-message {
+      max-width: 620px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      line-height: 1.4;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 30px;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    section { padding: 96px 0; }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      gap: 48px;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+
+    .section-heading .lead { margin-top: 0; }
+
+    .split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 54px;
+      align-items: center;
+    }
+
+    .photo-card {
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      background: var(--sand);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      object-fit: cover;
+    }
+
+    .distance-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .distance {
+      padding: 22px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.62);
+    }
+
+    .distance strong {
+      display: block;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .distance span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.35;
+    }
+
+    .dark-section {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .dark-section h2,
+    .dark-section h3 { color: var(--white); }
+
+    .dark-section .lead { color: rgba(255, 255, 255, 0.74); }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      min-height: 210px;
+      padding: 28px;
+      border: 1px solid rgba(226, 197, 138, 0.25);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .feature h3 {
+      margin-bottom: 12px;
+      color: var(--gold-light);
+      font-size: 1.25rem;
+    }
+
+    .feature p { color: rgba(255, 255, 255, 0.78); }
+
+    .wide-photo {
+      margin-top: 46px;
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    .wide-photo img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+    }
+
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+
+    .type-card {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--gold);
+      border-radius: 22px;
+      background: var(--white);
+      box-shadow: 0 14px 36px rgba(15, 31, 61, 0.08);
+    }
+
+    .type-card .label {
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .type-card .area {
+      margin-top: 14px;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .type-card .detail {
+      min-height: 52px;
+      margin-top: 8px;
+      color: var(--muted);
+    }
+
+    .type-card .from {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .type-card .price {
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .table-note {
+      margin: -26px 0 40px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .plan-card {
+      padding: 28px;
+      border-radius: 28px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .plan-card img {
+      width: 100%;
+      border-radius: 18px;
+      background: var(--sand);
+    }
+
+    .caption {
+      margin-top: 16px;
+      color: var(--muted);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .conditions {
+      background: var(--sand);
+    }
+
+    .condition-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .condition {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 26px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(15, 31, 61, 0.08);
+    }
+
+    .condition strong {
+      flex: 0 0 auto;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.55rem;
+      line-height: 1.1;
+    }
+
+    .condition span { color: #4c5870; }
+
+    .condition-note {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .benefit {
+      overflow: hidden;
+      border-radius: 30px;
+      background: linear-gradient(120deg, var(--navy), var(--navy-2));
+      color: var(--white);
+      padding: clamp(34px, 6vw, 64px);
+      box-shadow: var(--shadow);
+    }
+
+    .benefit .eyebrow { color: var(--gold-light); }
+
+    .benefit h2 {
+      max-width: 850px;
+      color: var(--white);
+      font-size: clamp(2rem, 4.6vw, 3.6rem);
+    }
+
+    .benefit p {
+      max-width: 760px;
+      margin-top: 20px;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 1.08rem;
+    }
+
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 42px;
+    }
+
+    .doc {
+      padding: 24px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--white);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .doc::before {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 3px;
+      margin: 0 auto 16px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 44px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 30px;
+      border-radius: 22px;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .timeline-item strong {
+      display: block;
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1.65rem;
+      line-height: 1.12;
+    }
+
+    .timeline-item span {
+      display: block;
+      margin-top: 10px;
+      color: var(--gold);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .timeline-item p {
+      margin-top: 10px;
+      color: var(--muted);
+    }
+
+    .closing {
+      padding: 110px 0;
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .closing h2 {
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--white);
+    }
+
+    .closing .lead {
+      margin-right: auto;
+      margin-left: auto;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .whatsapp-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 36px;
+      padding: 16px 26px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: "Jost", Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .whatsapp-button:hover,
+    .whatsapp-button:focus {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .signature {
+      margin-top: 34px;
+      color: rgba(255, 255, 255, 0.7);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .signature strong {
+      display: block;
+      color: var(--white);
+      font-size: 1rem;
+      letter-spacing: 0.22em;
+    }
+
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+
+      .section-heading,
+      .split { grid-template-columns: 1fr; }
+
+      .section-heading { gap: 20px; }
+
+      .feature-grid,
+      .type-grid,
+      .timeline { grid-template-columns: 1fr; }
+
+      .condition-list { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+      .photo-card img { min-height: 320px; }
+
+      .wide-photo img { height: 340px; }
+
+      .brand span:last-child { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+
+      .container { width: min(100% - 28px, 1120px); }
+
+      .hero-inner {
+        min-height: 88vh;
+        padding-bottom: 44px;
+      }
+
+      .distance-grid { grid-template-columns: 1fr; }
+
+      .docs-grid { grid-template-columns: 1fr; }
+
+      .condition { flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero-img" src="capa.jpg" alt="Sense Beach Hall, em Burgalhau, Maragogi">
+    <div class="container hero-inner">
+      <div class="brand">
+        <span>Erika Farias</span>
+        <span>Imóveis de alto padrão no litoral</span>
+      </div>
+
+      <p class="eyebrow">Praia de Burgalhau · Maragogi · Alagoas</p>
+      <h1>Sense Beach Hall</h1>
+      <p class="hero-subtitle">Maragogi</p>
+      <p class="hero-message">Raphael, preparei essa apresentação do Sense Beach Hall pra você.</p>
+      <div class="hero-meta" aria-label="Destaques do Sense Beach Hall">
+        <span>Pé na areia</span>
+        <span>Pré-lançamento FAMA</span>
+        <span>Studios a partir de R$ 299 mil</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="lugar-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">O lugar</p>
+          <h2 id="lugar-title">Praia de Burgalhau</h2>
+          <p class="lead">Um dos trechos mais valorizados de Maragogi, de mar calmo e piscinas naturais. O Sense Beach Hall fica pé na areia, ao lado do Lili Beach Club, em um terreno de mais de 18 mil m² de frente para o mar.</p>
+
+          <div class="distance-grid" aria-label="Distâncias de referência">
+            <div class="distance">
+              <strong>12 min</strong>
+              <span>do centro de Maragogi</span>
+            </div>
+            <div class="distance">
+              <strong>2h30</strong>
+              <span>de Maceió</span>
+            </div>
+            <div class="distance">
+              <strong>3h</strong>
+              <span>do Recife</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="photo-card" style="margin:0">
+          <img src="/sense-1.jpg" alt="Sense Beach Hall, em Burgalhau, Maragogi">
+        </figure>
+      </div>
+    </section>
+
+    <section class="dark-section" aria-labelledby="empreendimento-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">O empreendimento</p>
+            <h2 id="empreendimento-title">Estrutura de resort</h2>
+          </div>
+          <p class="lead">Cinco torres em um terreno de 18.289 m², com lazer completo à beira-mar, pensado para usar com a família ou rentabilizar na temporada.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>5 torres</h3>
+            <p>756 unidades, de studios a 2 quartos garden frente mar.</p>
+          </article>
+          <article class="feature">
+            <h3>Complexo aquático</h3>
+            <p>Cerca de 1.400 m² de lâmina d'água: piscinas adulto e infantil, borda infinita, raia aquecida e prainha.</p>
+          </article>
+          <article class="feature">
+            <h3>Dois rooftops</h3>
+            <p>À beira-mar, com piscina e espaço gourmet.</p>
+          </article>
+          <article class="feature">
+            <h3>Lazer completo</h3>
+            <p>Academia, saunas, sala de massagem, restaurante, minimercado e ballroom para eventos.</p>
+          </article>
+          <article class="feature">
+            <h3>492 vagas rotativas</h3>
+            <p>Em edifício-garagem, por ordem de chegada.</p>
+          </article>
+          <article class="feature">
+            <h3>Áreas comuns entregues</h3>
+            <p>Mobiliadas e climatizadas, com Wi-Fi e gerador.</p>
+          </article>
+        </div>
+
+        <figure class="wide-photo" style="margin-left:0;margin-right:0">
+          <img src="/sense-2.jpg" alt="Áreas de lazer do Sense Beach Hall">
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="tipologias-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tipologias</p>
+            <h2 id="tipologias-title">Valores da tabela</h2>
+          </div>
+          <p class="lead">Tabela oficial de pré-lançamento, dezembro de 2026. Valores por faixa de vista e pavimento, sujeitos à disponibilidade.</p>
+        </div>
+
+        <div class="type-grid">
+          <article class="type-card">
+            <p class="label">Studio tipo</p>
+            <p class="area">20,28 m²</p>
+            <p class="detail">Norte R$ 299 a 310 mil · Sul Piscina R$ 315 a 325 mil · Leste R$ 325 a 335 mil</p>
+            <p class="from">A partir de</p>
+            <p class="price">R$ 299 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">Studio garden</p>
+            <p class="area">31,87 a 33,02 m²</p>
+            <p class="detail">Térreo, com área externa privativa</p>
+            <p class="from">Faixa de</p>
+            <p class="price">R$ 399 a 430 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">1 quarto tipo</p>
+            <p class="area">27,20 m²</p>
+            <p class="detail">Pavimento tipo</p>
+            <p class="from">Faixa de</p>
+            <p class="price">R$ 415 a 450 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">1 quarto garden</p>
+            <p class="area">45,45 m²</p>
+            <p class="detail">Térreo, com área externa privativa</p>
+            <p class="from">Faixa de</p>
+            <p class="price">R$ 519 a 550 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">2 quartos</p>
+            <p class="area">47,03 a 49,20 m²</p>
+            <p class="detail">Lateral e frente mar</p>
+            <p class="from">Faixa de</p>
+            <p class="price">R$ 739 a 855 mil</p>
+          </article>
+
+          <article class="type-card">
+            <p class="label">2 quartos garden</p>
+            <p class="area">84,17 a 110,06 m²</p>
+            <p class="detail">Lateral e frente mar, com área externa privativa</p>
+            <p class="from">Faixa de</p>
+            <p class="price">R$ 1,0 a 1,35 milhão</p>
+          </article>
+        </div>
+
+        <p class="table-note">Metragens e valores conferidos na tabela oficial de vendas da FAMA (dezembro/2026). Nesta etapa estão liberadas as torres 1, 3 e 5.</p>
+
+        <figure class="plan-card" style="margin:0">
+          <img src="planta-studio.jpg" alt="Planta do studio tipo do Sense Beach Hall">
+          <figcaption class="caption">Planta do studio tipo · 20,28 m²</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="conditions" aria-labelledby="condicoes-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Condições</p>
+            <h2 id="condicoes-title">Condições de pagamento</h2>
+          </div>
+          <p class="lead">Fluxo durante a obra, com saldo financiado na entrega. As parcelas são corrigidas pelo INCC-DI durante a obra.</p>
+        </div>
+
+        <div class="condition-list">
+          <div class="condition">
+            <strong>Studio tipo</strong>
+            <span><b>Sinal de R$ 15 mil</b> · 30 dias R$ 10 mil · 60 dias R$ 10 mil · 58 mensais de R$ 990 · 10 semestrais de R$ 3.500 · saldo na entrega (no studio de R$ 299 mil, saldo de R$ 171.580)</span>
+          </div>
+          <div class="condition">
+            <strong>1 quarto tipo</strong>
+            <span><b>Sinal de R$ 15 mil</b> · 30 e 60 dias de R$ 12.500 · 58 mensais de R$ 1.600 · 10 semestrais de R$ 4.500 · saldo na entrega</span>
+          </div>
+          <div class="condition">
+            <strong>2 quartos tipo</strong>
+            <span><b>Sinal de R$ 30 mil</b> · 30 e 60 dias de R$ 20 mil · 58 mensais de R$ 2.800 a 3.300 · 10 semestrais de R$ 8.000 · saldo na entrega</span>
+          </div>
+          <div class="condition">
+            <strong>1%</strong>
+            <span><b>Pix de reserva</b> · garante a unidade na tabela de pré-lançamento</span>
+          </div>
+          <div class="condition">
+            <strong>INCC-DI</strong>
+            <span><b>Correção das parcelas</b> · durante a obra, conforme a minuta</span>
+          </div>
+        </div>
+
+        <p class="condition-note">Tabela oficial de pré-lançamento (dezembro/2026). Disponibilidade das unidades sujeita a confirmação na reserva.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="documentacao-title" style="padding-top:24px">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Reserva</p>
+            <h2 id="documentacao-title">Documentação necessária</h2>
+          </div>
+          <p class="lead">Para reservar e garantir a sua unidade, separe os documentos abaixo. Com a documentação e o Pix de reserva de 1%, sua unidade fica garantida nas condições da tabela de pré-lançamento.</p>
+        </div>
+
+        <div class="docs-grid" aria-label="Documentos necessários para a reserva">
+          <div class="doc">RG e CPF ou CNH</div>
+          <div class="doc">Certidão de estado civil</div>
+          <div class="doc">Comprovante de residência (até 60 dias)</div>
+          <div class="doc">Imposto de renda</div>
+          <div class="doc">Comprovante de renda</div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cronograma-title" style="background:#fff">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Cronograma</p>
+            <h2 id="cronograma-title">Até a entrega</h2>
+          </div>
+          <p class="lead">O Sense Beach Hall está em pré-lançamento. Quem entra agora pega a tabela de abertura e escolhe a unidade com calma, no projeto.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <strong>Dezembro / 2026</strong>
+            <span>Pré-lançamento</span>
+            <p>Pré-cadastro e reserva das unidades das torres 1, 3 e 5.</p>
+          </article>
+          <article class="timeline-item">
+            <strong>Registro de incorporação</strong>
+            <span>Contrato</span>
+            <p>Após a liberação do RI, contrato para assinatura em até 48 horas.</p>
+          </article>
+          <article class="timeline-item">
+            <strong>Até 31/12/2031</strong>
+            <span>Habite-se</span>
+            <p>Prazo previsto na minuta para a conclusão do empreendimento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="container">
+      <p class="eyebrow">Próximo passo</p>
+      <h2>Vamos marcar uma reunião? Te apresento o projeto e as unidades disponíveis nele.</h2>
+      <p class="lead">Uma ligação de vídeo rápida, no melhor horário para você, para tirar suas dúvidas e escolher a unidade ideal.</p>
+      <a class="whatsapp-button" href="https://wa.me/5581997590088?text=Oi%2C%20Erika!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20Sense%20Beach%20Hall%20e%20quero%20marcar%20a%20reuni%C3%A3o." target="_blank" rel="noopener">Falar com Erika no WhatsApp · (81) 99759-0088</a>
+      <p class="signature"><strong>Erika Farias</strong>Sense Beach Hall · Praia de Burgalhau · Maragogi/AL</p>
+    </div>
+  </footer>
+</body>
+</html>
